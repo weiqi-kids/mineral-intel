@@ -1,0 +1,16 @@
+{
+  "total_raw": 342,
+  "dup_title": 180,
+  "no_date": 0,
+  "too_old": 121,
+  "gate1_fail": 13,
+  "gate2_fail": 15,
+  "passed": 13,
+  "gate2_samples": [
+    "Lynas Corporation Limited (LYC.AX) stock price, news, quote and history - Yahoo Finance UK",
+    "Ucore Rare Metals Inc. (UCU.V) stock price, news, quote and history - Yahoo Finance Australia",
+    "Ucore Rare Metals Inc (U9UA.HM) Income Statement - Yahoo! Finance Canada",
+    "Ucore Rare Metals Inc. (TSXV:UCU) Climbs Steadily as the Louisiana Air Permit Clears Room for Its En",
+    "Ucore Rare Metals Inc (U9UA.HM) valuation measures and financial statistics - Yahoo Finance UK"
+  ]
+}

@@ -1,0 +1,134 @@
+{
+  "date": "2026-11-29",
+  "generated_at": "2026-11-29T16:39:23.950126Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "energy_fuels-2026-11-29-002",
+      "importance_score": 0.7,
+      "importance_reasons": [
+        "多公司提及"
+      ],
+      "title": "Energy Fuels closes $243M ASM deal to build rare-earth supply chain - Dealroom",
+      "companies": [
+        "energy_fuels",
+        "asm"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTC1HUmY1NVhIM2VZMzBWRDZNbG5ZazNjZE9ZQXotRFNlemhUdlpJNTdqY3lwQkN5MldHQlg1aDJSR2ZoNV9hNG5NaGtLaUxKX2U0RUZDQmNaMU5qLW1jdHpZZGluX0NKV21DTXIxZlRLRldDZGxESjlGYVFNZktyOVIzTlNPMWVSMmxNN0ZPNE5VWFR5LTRqTEVJMElzTmlUcXc?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "unknown-2026-11-29-001",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "HAS - Kabin Buri Rare Earth Processing Shift Will Drive Long-Term Value In Critical Minerals - Simply Wall St",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "critical_mineral_policy",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMingJBVV95cUxQS0lPUWtiZENKNXF4NjVKWkF3SjIzcnZ6Z1FUSHdDSTV6QUdwbEJyWXNWVnJmOC1CZXh5bFVieWsxdlJ1RC1pOTA2Uk1SSThhcDV0TFV5aHZOaUxtU0MyQmwzYWh4dER2eWJsc3RTcDcxX2hZM2FQMmhLaUxkSURUYkxmZm1wZVFfaDZFUVpXdUdtNDVjT0N5bWxHQkplR0YxX1RfZk00Z3Q5Q1NPYk5ybmh6Qm9WMmdaTU5rV28yUTNGRXo0bnZjUEl5VXE2TG5OS091VWhOam9LTnlxdm5XcUZYMWo4c21iNXRvbHhsSU85NThYT0dqa0s5NkFDOEt5WDhQNWRKeFpHMXVpaGdEeEtJekRmcEZzcGlqSl9n?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "critical_mineral_policy": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "industry_general": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 2,
+    "sentiment_distribution": {
+      "positive": 0,
+      "neutral": 2,
+      "negative": 0
+    },
+    "top_companies": [
+      {
+        "id": "energy_fuels",
+        "count": 1
+      },
+      {
+        "id": "asm",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "critical_mineral_policy",
+        "count": 1
+      },
+      {
+        "id": "industry_general",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 342,
+    "dup_title": 180,
+    "too_old": 121,
+    "gate1_blocked": 13,
+    "gate2_blocked": 15,
+    "passed": 13,
+    "pass_rate": "8.0%",
+    "gate2_block_rate": "9.3%",
+    "gate2_samples": [
+      "Lynas Corporation Limited (LYC.AX) stock price, news, quote and history - Yahoo Finance UK",
+      "Ucore Rare Metals Inc. (UCU.V) stock price, news, quote and history - Yahoo Finance Australia",
+      "Ucore Rare Metals Inc (U9UA.HM) Income Statement - Yahoo! Finance Canada",
+      "Ucore Rare Metals Inc. (TSXV:UCU) Climbs Steadily as the Louisiana Air Permit Clears Room for Its En",
+      "Ucore Rare Metals Inc (U9UA.HM) valuation measures and financial statistics - Yahoo Finance UK"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 2 則事件，焦點為Energy Fuels、Australian Strategic Materials相關動態：「Energy Fuels closes $243M ASM deal to build rare-earth su...」。主要關注主題為關鍵礦物政策、礦業產業通用，市場情緒中性。",
+    "signals": [
+      {
+        "text": "Energy Fuels closes $243M ASM deal to build rare-earth supply chain - Dealroom",
+        "level": "yellow"
+      },
+      {
+        "text": "HAS - Kabin Buri Rare Earth Processing Shift Will Drive Long-Term Value In Cr...（關鍵礦物政策、礦業產業通用）",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

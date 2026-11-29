@@ -1,5 +1,43 @@
 [
   {
+    "id": "unknown-2026-11-29-001",
+    "date": "2026-11-29",
+    "companies": [],
+    "topics": [
+      "critical_mineral_policy",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "HAS - Kabin Buri Rare Earth Processing Shift Will Drive Long-Term Value In Critical Minerals - Simply Wall St",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMingJBVV95cUxQS0lPUWtiZENKNXF4NjVKWkF3SjIzcnZ6Z1FUSHdDSTV6QUdwbEJyWXNWVnJmOC1CZXh5bFVieWsxdlJ1RC1pOTA2Uk1SSThhcDV0TFV5aHZOaUxtU0MyQmwzYWh4dER2eWJsc3RTcD",
+    "sources": [
+      {
+        "name": "hastings",
+        "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxQS0lPUWtiZENKNXF4NjVKWkF3SjIzcnZ6Z1FUSHdDSTV6QUdwbEJyWXNWVnJmOC1CZXh5bFVieWsxdlJ1RC1pOTA2Uk1SSThhcDV0TFV5aHZOaUxtU0MyQmwzYWh4dER2eWJsc3RTcDcxX2hZM2FQMmhLaUxkSURUYkxmZm1wZVFfaDZFUVpXdUdtNDVjT0N5bWxHQkplR0YxX1RfZk00Z3Q5Q1NPYk5ybmh6Qm9WMmdaTU5rV28yUTNGRXo0bnZjUEl5VXE2TG5OS091VWhOam9LTnlxdm5XcUZYMWo4c21iNXRvbHhsSU85NThYT0dqa0s5NkFDOEt5WDhQNWRKeFpHMXVpaGdEeEtJekRmcEZzcGlqSl9n?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "energy_fuels-2026-11-29-002",
+    "date": "2026-11-29",
+    "companies": [
+      "energy_fuels",
+      "asm"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Energy Fuels closes $243M ASM deal to build rare-earth supply chain - Dealroom",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxQTC1HUmY1NVhIM2VZMzBWRDZNbG5ZazNjZE9ZQXotRFNlemhUdlpJNTdqY3lwQkN5MldHQlg1aDJSR2ZoNV9hNG5NaGtLaUxKX2U0RUZDQmNaMU5qLW1jdHpZZGluX0NKV21DTXIxZl",
+    "sources": [
+      {
+        "name": "asm",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTC1HUmY1NVhIM2VZMzBWRDZNbG5ZazNjZE9ZQXotRFNlemhUdlpJNTdqY3lwQkN5MldHQlg1aDJSR2ZoNV9hNG5NaGtLaUxKX2U0RUZDQmNaMU5qLW1jdHpZZGluX0NKV21DTXIxZlRLRldDZGxESjlGYVFNZktyOVIzTlNPMWVSMmxNN0ZPNE5VWFR5LTRqTEVJMElzTmlUcXc?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "lynas-2026-11-28-001",
     "date": "2026-11-28",
     "companies": [
@@ -15,6 +53,79 @@
       {
         "name": "lynas",
         "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBRZzdhYThDakZmR2stV3Z1VnF4YlREYkRZamZLVF9uQ1k1MERFdl93UnpyMGljeF83clVUdG9JMmhreXpDbWtVcXNVaUlSSnN5M0UzQjZRT1Bwd1pFNkdBXzVIa29wZlNzNmE0ZmFTbGRxd25OWEg1R2FvQQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "lynas-2026-11-28-002",
+    "date": "2026-11-28",
+    "companies": [
+      "lynas"
+    ],
+    "topics": [],
+    "impact": "positive",
+    "title": "Lynas needs a new CEO. Deals and delays are not helping - AFR",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxPYnlZajJ3WmF0cmtoZ2VfbUJkTFhVbjljU0ZLRmJzaGV1NDhzeThfdFhOajl6SHFWWFpDd2lvUlFjZ0padHhPUk40TF9POUpqdkJybks0S1Y1RXA0UXpVMjNlWnpVQXpWTUtpcWc3Qz",
+    "sources": [
+      {
+        "name": "lynas",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPYnlZajJ3WmF0cmtoZ2VfbUJkTFhVbjljU0ZLRmJzaGV1NDhzeThfdFhOajl6SHFWWFpDd2lvUlFjZ0padHhPUk40TF9POUpqdkJybks0S1Y1RXA0UXpVMjNlWnpVQXpWTUtpcWc3QzdGZVVNWGJGbUotUmVRQ0ZNaGNQWFZxZzAyN1dsSk1kclJHYnhVOUhVMEpvSG0yNzVzeWhqb3RxeTFBb2tnUWpKYU0xOA?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "ucore-2026-11-28-003",
+    "date": "2026-11-28",
+    "companies": [
+      "ucore"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Ucore Rare Metals Inc (U9UA.HM) income statement - Yahoo Finance UK",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZEFVX3lxTE5VTTlCYlo5eUFHV0tGTi1zUk5DT3lsMkpDSmo4NHpyQ1JhamtOZ2lrVDNOSXVfMTh6TjNfelRVZGkzeTlnSEtWSW1Wb2RXVGxVdFZYdUR5bkFKVmktRmR2NmJVcDA?oc=5\" target=\"",
+    "sources": [
+      {
+        "name": "ucore",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5VTTlCYlo5eUFHV0tGTi1zUk5DT3lsMkpDSmo4NHpyQ1JhamtOZ2lrVDNOSXVfMTh6TjNfelRVZGkzeTlnSEtWSW1Wb2RXVGxVdFZYdUR5bkFKVmktRmR2NmJVcDA?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-11-28-004",
+    "date": "2026-11-28",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Montana's mining industry is eyeing a boom. But will it go bust? - Elko Daily Free Press",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxOMUdXWDRVQldRa2ZkOTRkQm1NY2RhVTNKaDRaT095VXRJcGtKbDdPNE1PbkVUUTVpUHdPa25hYlRMc3psTFotZEdEZmtyOGxPcHpTemhjVng0SG5pMlQ4ZWMxdU1xMzFsNTBZTExIUm",
+    "sources": [
+      {
+        "name": "google_rare_earth",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOMUdXWDRVQldRa2ZkOTRkQm1NY2RhVTNKaDRaT095VXRJcGtKbDdPNE1PbkVUUTVpUHdPa25hYlRMc3psTFotZEdEZmtyOGxPcHpTemhjVng0SG5pMlQ4ZWMxdU1xMzFsNTBZTExIUm5iVEVXX0U4VThFVjlFcXliNU9rLVVKN1lZWE5HUnI4bURJVVpJclBnSng1QjBacGc?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-11-28-005",
+    "date": "2026-11-28",
+    "companies": [],
+    "topics": [
+      "critical_mineral_policy",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "China extends suspension period for its ban on export of critical minerals to US - Alaska Native News",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxNUHVQRmNCNUkxN2xKZVZBV2x3ZzVVZmRMVkgtSWJfT2JUNnRfTHAyUzM3MjJ4NzFfMWFYWF9HYUExQ1lpWFBtdlluaVl1cVBZTHgzdkI0T2d0T3BZZDN0elg1bzZBemhCaTJnVzNLWn",
+    "sources": [
+      {
+        "name": "google_china_rare_earth",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNUHVQRmNCNUkxN2xKZVZBV2x3ZzVVZmRMVkgtSWJfT2JUNnRfTHAyUzM3MjJ4NzFfMWFYWF9HYUExQ1lpWFBtdlluaVl1cVBZTHgzdkI0T2d0T3BZZDN0elg1bzZBemhCaTJnVzNLWnlaWjZEbUxUQlh3S3ladHNISDEwcXZ2YWtidkc4VlN3aE5kVVpRX3NudGUtRkVhZjk1OTJPZEVfWDAtMVNFeTBNSVQ3R0Z0Zi1lRHc?oc=5",
         "type": "rss"
       }
     ]
@@ -380,6 +491,43 @@
       {
         "name": "northern_miner",
         "url": "https://www.northernminer.com/news/barrick-gives-mine-managers-more-say-on-targets/1003898385/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "neo-2026-11-27-021",
+    "date": "2026-11-27",
+    "companies": [
+      "neo"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Neo Performance Materials Inc (N14.HA) latest stock news and headlines - Yahoo Finance UK",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE0wVU5OZFFQeHR2QTJ2VWRQNkF3SGMwSzQ3bXpWSl9JVVZ6N2R1QWh3aHlTcDZQYmhtWWRyRGstaUVicHJEN2Y2Njd6V19DR2ZYZG9qRDNLN3FBeTQ?oc=5\" target=\"_blank\">Neo ",
+    "sources": [
+      {
+        "name": "neo",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0wVU5OZFFQeHR2QTJ2VWRQNkF3SGMwSzQ3bXpWSl9JVVZ6N2R1QWh3aHlTcDZQYmhtWWRyRGstaUVicHJEN2Y2Njd6V19DR2ZYZG9qRDNLN3FBeTQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-11-27-022",
+    "date": "2026-11-27",
+    "companies": [],
+    "topics": [
+      "critical_mineral_policy",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Benchmark launches all-origin and non-China prices for six critical minerals delivered into the US - Benchmark Source",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi2wFBVV95cUxOQlF3bWlDNGJCeEswdk05bU5RNGNCdFJyVWdqRVQ4d2VTMkNkZkswcVNnYnhoSEpuOGxmN2x3dzhDLW94RWtaNWdab21ZbjhoTjVwMzFkb2tYWW1xaTJzNk8ydDZlYnFEZnItX3dyRD",
+    "sources": [
+      {
+        "name": "google_rare_earth",
+        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOQlF3bWlDNGJCeEswdk05bU5RNGNCdFJyVWdqRVQ4d2VTMkNkZkswcVNnYnhoSEpuOGxmN2x3dzhDLW94RWtaNWdab21ZbjhoTjVwMzFkb2tYWW1xaTJzNk8ydDZlYnFEZnItX3dyRDVMVmZocXBXWjR1bmR6VFo4cm8zaWs5TlpLVnM1aDViU09McVNFV3BKOXN1bDFpOVhDeWNHWkV0NlF4bEpwMWhKdF85bktONFhISVNiX2NRcFVKLUxrT3prQy1wUUFQTVZoZ04xQTcwd0ZLRmM?oc=5",
         "type": "rss"
       }
     ]
@@ -887,6 +1035,44 @@
       {
         "name": "google_china_rare_earth",
         "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOcHdQcW5kWW5acVB5V3dlOWZHTXZ3d19kb3Zjd0VnRGJZemVPZFJsUWs3TXBFV3VUZzZSVlR3Y1R2TXBvMmVhSm9NdGpIS0Z2RUxmVV9pUFJTOUlrbGttSzJpOUs1LUZ2RHFaNWhTdWZBSkNiY3YtUFIzLXNudjBnYTc4YW5vQVN6MHp6QXVMSUtwUDhWQXd2Vk4weUtjWnpfSXpJMEJaXzNuVEJKVlZFdTM3ajBudzNXRFNzejdXdWczODAwMTZN0gHKAUFVX3lxTFBlRUFKQi1ldTZNSGZRMkpadnkyUGpYSVo5X05wSVd3NWRVMjJZSE1pWHV2YzJWYjBSakZQcy1GVWszN2dzMHh0ZGF2UEVlV3VNdm9yWTd0UlVic0RSeEg2SU9XdUYtMV9PV1VmekYxalFzallhLU91M09HTmZVWm1jOVRPRHl2U1dWSVFoSzcxd0lkNmM3NTlQOElTZlhQR3JzdWc2VHFpMnkyRWE2QUVsR045QjBmb1lKOGN1OFI3MmpxNVA0c0pxQUE?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "rainbow-2026-11-26-028",
+    "date": "2026-11-26",
+    "companies": [
+      "rainbow"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Enterprise value to EBITDA forward of RAINBOW RARE EARTHS LTD. – OTC:RBWRF - TradingView",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdkJIQVEyV0lUam9CMzZOY2xHa2I3a2cwNUVzOWs0SGRxaG40dko2M2thUnU1SnVkRWE4ZkpEVHdiY2RITm5fZk5QeTE1MERNS2VJU0ZaQ3gwVm13aTZFYTcwVUVzeTk4eEVLSXZQS0",
+    "sources": [
+      {
+        "name": "rainbow",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdkJIQVEyV0lUam9CMzZOY2xHa2I3a2cwNUVzOWs0SGRxaG40dko2M2thUnU1SnVkRWE4ZkpEVHdiY2RITm5fZk5QeTE1MERNS2VJU0ZaQ3gwVm13aTZFYTcwVUVzeTk4eEVLSXZQS05kZ2M0Tk15NWtDYnM0Yi10OUtrNVdwaVA3RktzZEc4WkhGMy1kSkFUMGNXa3dRMmhXcFhUZHRuQzZXSjg?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "neo-2026-11-26-029",
+    "date": "2026-11-26",
+    "companies": [
+      "neo"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Neo Performance Materials Stock Price Forecast. Should You Buy NEO.TO? - StockInvest.us",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiS0FVX3lxTE9UejdOa0ctR2hHb2gwcHhZYkwwZUY5S25fNU1zdWZTVXhmUTRMQU9xOTlLbDl5cWJtXzlDU2lRcE9ULVo1RkgtWlpqMA?oc=5\" target=\"_blank\">Neo Performance Materials",
+    "sources": [
+      {
+        "name": "neo",
+        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9UejdOa0ctR2hHb2gwcHhZYkwwZUY5S25fNU1zdWZTVXhmUTRMQU9xOTlLbDl5cWJtXzlDU2lRcE9ULVo1RkgtWlpqMA?oc=5",
         "type": "rss"
       }
     ]
@@ -1435,6 +1621,26 @@
     ]
   },
   {
+    "id": "arafura-2026-11-25-030",
+    "date": "2026-11-25",
+    "companies": [
+      "arafura"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Vanguard Group Becomes Substantial Holder in Arafura Rare Earths with 5.021% Stake - Kalkine",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxPenVMamFWZ0tna09xdWhJV2V4aTEwZHBQNWU2S0wzU3ZuMVlXbWtyREY5LVdLUkJueTBtTUdISENfTDF4UTdVc3Nnc280N0xzajJqZkkxOVo4ZFJkOEk4LW1VdEVQaGMyNWRfdGxoX2",
+    "sources": [
+      {
+        "name": "arafura",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPenVMamFWZ0tna09xdWhJV2V4aTEwZHBQNWU2S0wzU3ZuMVlXbWtyREY5LVdLUkJueTBtTUdISENfTDF4UTdVc3Nnc280N0xzajJqZkkxOVo4ZFJkOEk4LW1VdEVQaGMyNWRfdGxoX2JMQkEwMm5seFJKTGo0TjFYZ2hXUnZhYzZCdDJvSGR4Q1FtX0lleXpUWkl0UTg2VjB2ZUNGWVZIMW1ZWDd5aU9sLWZiWVpXdm9kaENKQkdNQQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "lynas-2026-11-24-001",
     "date": "2026-11-24",
     "companies": [
@@ -1972,6 +2178,24 @@
     ]
   },
   {
+    "id": "unknown-2026-11-24-030",
+    "date": "2026-11-24",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Best Rare Earth Stocks to Buy Now November 2026 - Zacks Investment Research",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTE5Kb3JyUVVPQUU2Z1ZLN2xScXE0SldVZTNHSW5kYldwTmR2QnlEN3B1aTZkREE2VGNfMW9reDRUODNFY2ZkQU9lT1JHRTRTTWlTcmlFYkZ0RzhDQnRkeVk1RFBHYWdaRDZkeFZTNXZhWX",
+    "sources": [
+      {
+        "name": "google_rare_earth",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5Kb3JyUVVPQUU2Z1ZLN2xScXE0SldVZTNHSW5kYldwTmR2QnlEN3B1aTZkREE2VGNfMW9reDRUODNFY2ZkQU9lT1JHRTRTTWlTcmlFYkZ0RzhDQnRkeVk1RFBHYWdaRDZkeFZTNXZhWXFxdGhB?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "north_rare_earth-2026-11-23-001",
     "date": "2026-11-23",
     "companies": [
@@ -2478,6 +2702,24 @@
       {
         "name": "north_rare_earth",
         "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQVkdoUU1YS1pFU2ZaRU0xRjE4empyMjQtaDdGa3QyYktMNGlxVC1EWUNESjRVX3NBVV9RZUlZaVo0VFBaRGJkTUNCd0FiRElLcFlGd3RNZWNEX2RBeHp5LV8zM3NhdjlESzhuS2RoZWhuNWZzeGNHcHRiZEU4bmVMUHlSamg4QS1SMnM5MmgzZjRxLVpfY21CZzRYNzM4eFZpR2gxcUdNLUNKNjRTck11Y3h4T2dSZ1dsajN0NzU3SUxVNWFa?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "ucore-2026-11-23-029",
+    "date": "2026-11-23",
+    "companies": [
+      "ucore"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Ucore Rare Metals Inc. Reports Earnings Results for the Third Quarter and Nine Months Ended September 30, 2026 - marketscreener.com",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi5wFBVV95cUxNN29wUkNoLXhRRHNYVWFFT2NyMjA4NTlSZUpYcVFlZF8xNk9DTmIxaVBrX1c4NVlwWjl2U2U1VDZQYWxWOFlnbXRKekhQeEQwTDRBSWJ0b05WcXN3aGlUaHdHUl92NEJlNnJXV1hMNF",
+    "sources": [
+      {
+        "name": "ucore",
+        "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNN29wUkNoLXhRRHNYVWFFT2NyMjA4NTlSZUpYcVFlZF8xNk9DTmIxaVBrX1c4NVlwWjl2U2U1VDZQYWxWOFlnbXRKekhQeEQwTDRBSWJ0b05WcXN3aGlUaHdHUl92NEJlNnJXV1hMNFhwWkFFT1lHNU1pbEVXMzMzTGJwTWNXQTl2UFJfZGR5UExGdmgxSHJRUjY0OWM5QUppZFZvcjQ0U3pGV0ZNTEIycU54NDdEdTYxc05pdlA3U3ZuQ2JVTFF3X2JpOG5sMVRYM3Fic1FuOUc0Q2RrcUdVcjVOOHBDRkU?oc=5",
         "type": "rss"
       }
     ]
