@@ -1,0 +1,236 @@
+{
+  "date": "2026-11-30",
+  "generated_at": "2026-11-30T20:41:05.321291Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "lynas-2026-11-30-001",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "How Is Lynas Rare Earths (ASX:LYC) Expanding Its Magnet Supply Chain Into 2027? - Kalkine",
+      "companies": [
+        "lynas"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "magnet_supply",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.5
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxObnY3NUl0dE1FY3YycWNLamNHXzNzX2VLOElubTZfVVZ5dFRNcncyMm0xNmRHRlpDYldyZF9aay1KMTVUd040STlIYWkxZklNd082b3RXSDMweWd3czNSblNoTklNLWJoNG1WZlBsd3ExdFYtV3dnSDViRG4wcmZkZlo5WEVkU2h0bUlZbFUycVVSLU5fWDBMMWJqSnpkWG5ES0ZUc3ZCblRlN1Z4MS1j?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "unknown-2026-11-30-002",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Australia’s Gina Rinehart Playing A Key Role In Brazilian Rare Earths - Hancock Prospecting",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRGx5NnFCc0VPVk9yQ0Jtc3oybTZTSHAya1VwekQwNUJFMm5pLWoxV0k4TGo5TUhkdTU2ZzNOLWN5bUdXd0twdWRzcFJ6VmYtSzdzQUpwX216TnNCU0FDQjBQV2tZTmplTzJQdjczOVpxbFpIRjZBMlZJSTl4NGNmLXREN0MzR1N3RFpnVlBwZ0M5Z2Juem1wRGlyYU9wRkJUaHlCSUFkYUNXTGM?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "unknown-2026-11-30-003",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Rinehart’s Hancock holds stakes in Brazil’s rare earths - Mining.com.au",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOT1NNS2FCdVEwNXhjWXh4YWxDSHdURjdnSG54NmVsX3pHOWhGZ09ROU5oeTVQY2U3b05uNV9wZ1hHNUsyVWlvbVJVVTVWWGd0dVVRS2hEOTFUUzlSS1ZoOXRtazFUSmhOSXhwV3NzZlFYZ1cyd0psR1dVVmk3NXpSblVR?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "unknown-2026-11-30-004",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Gansu Rare Earth Yttrium-Iron Alloy Commercial Scale 2025 - Rare Earth Exchanges",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE84eVFSUUpSZ0YzeTk3cVY0SzNUbUsza2JKdnA1OTJmRFVtTHcwUnRyS1gzazF2M21wVWJIZ0hxYWV2MjZWOGJ6cjNuZUZqVlAtVVRYaEVkUmROVGttUlNSRGNTaHo5bWdOMms1UWd0NXgyRmV3WEp0WjVac2c?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "arafura-2026-11-30-005",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Can Arafura Rare Earths Shares Turn a Corner? - TheBull.com.au",
+      "companies": [
+        "arafura"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE8zTHAtMWdkQkJuQmtCelBQNFFYaFhfUTktdmJvY3U3RmZUc3pjblBvTVBjeHFIbXU5M2s1UHVFTnZYdmNJMjRoV0hsTFc2dW1qOEdrZjhYOHVpbFV3VHJxb3NfdHdJYWpaZ0QweG1udXJRR21xTkJ0anprT01DUQ?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "magnet_supply": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.5,
+      "sentiment_7d_avg": null
+    },
+    "industry_general": {
+      "today": 29,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.02,
+      "sentiment_7d_avg": null
+    },
+    "critical_mineral_policy": {
+      "today": 2,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "china_export_control": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 30,
+    "sentiment_distribution": {
+      "positive": 1,
+      "neutral": 29,
+      "negative": 0
+    },
+    "top_companies": [
+      {
+        "id": "arafura",
+        "count": 3
+      },
+      {
+        "id": "lynas",
+        "count": 1
+      },
+      {
+        "id": "shenghe",
+        "count": 1
+      },
+      {
+        "id": "vital",
+        "count": 1
+      },
+      {
+        "id": "mp_materials",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 29
+      },
+      {
+        "id": "critical_mineral_policy",
+        "count": 2
+      },
+      {
+        "id": "magnet_supply",
+        "count": 1
+      },
+      {
+        "id": "china_export_control",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 352,
+    "dup_title": 171,
+    "too_old": 129,
+    "gate1_blocked": 16,
+    "gate2_blocked": 2,
+    "passed": 34,
+    "pass_rate": "18.8%",
+    "gate2_block_rate": "1.1%",
+    "gate2_samples": [
+      "Vital Metals Terminates Less Than Marketable Parcel Share Sale Facility With No Shares Sold - Kalkin",
+      "Ucore Rare Metals Inc. (UCU.V) stock price, news, quote and history - Yahoo Finance Australia"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 30 則事件，焦點為Arafura Rare Earths、萊納斯、盛和資源相關動態：「How Is Lynas Rare Earths (ASX:LYC) Expanding Its Magnet S...」。整體情緒偏正面，市場信心回溫。",
+    "signals": [
+      {
+        "text": "How Is Lynas Rare Earths (ASX:LYC) Expanding Its Magnet Supply Chain Into 202...（磁鐵供應、礦業產業通用）",
+        "level": "green"
+      },
+      {
+        "text": "Australia’s Gina Rinehart Playing A Key Role In Brazilian Rare Earths - Hanco...（礦業產業通用）",
+        "level": "green"
+      },
+      {
+        "text": "磁鐵供應話題出現 1 則，需持續關注供應鏈壓力。",
+        "level": "yellow"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

@@ -1,0 +1,13 @@
+{
+  "total_raw": 352,
+  "dup_title": 171,
+  "no_date": 0,
+  "too_old": 129,
+  "gate1_fail": 16,
+  "gate2_fail": 2,
+  "passed": 34,
+  "gate2_samples": [
+    "Vital Metals Terminates Less Than Marketable Parcel Share Sale Facility With No Shares Sold - Kalkin",
+    "Ucore Rare Metals Inc. (UCU.V) stock price, news, quote and history - Yahoo Finance Australia"
+  ]
+}

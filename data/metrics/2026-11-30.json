@@ -1,0 +1,49 @@
+{
+  "date": "2026-11-30",
+  "total_events": 30,
+  "by_company": {
+    "lynas": {
+      "count": 1,
+      "sentiment_avg": 0.5
+    },
+    "arafura": {
+      "count": 3,
+      "sentiment_avg": 0.0
+    },
+    "shenghe": {
+      "count": 1,
+      "sentiment_avg": 0.0
+    },
+    "vital": {
+      "count": 1,
+      "sentiment_avg": 0.0
+    },
+    "mp_materials": {
+      "count": 1,
+      "sentiment_avg": 0.0
+    }
+  },
+  "by_topic": {
+    "magnet_supply": {
+      "count": 1,
+      "sentiment_avg": 0.5
+    },
+    "industry_general": {
+      "count": 29,
+      "sentiment_avg": 0.02
+    },
+    "critical_mineral_policy": {
+      "count": 2,
+      "sentiment_avg": 0.0
+    },
+    "china_export_control": {
+      "count": 1,
+      "sentiment_avg": 0.0
+    }
+  },
+  "baselines_used": {
+    "companies": {},
+    "topics": {}
+  },
+  "supply_chain_activity": []
+}
