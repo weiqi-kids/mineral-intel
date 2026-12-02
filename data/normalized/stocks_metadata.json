@@ -1,80 +1,80 @@
 {
   "mp_materials": {
     "earliest": "2020-06-22",
-    "latest": "2026-11-30",
-    "count": 1619,
+    "latest": "2026-12-01",
+    "count": 1620,
     "history_complete": true
   },
   "lynas": {
     "earliest": "2000-01-03",
-    "latest": "2026-11-30",
-    "count": 6848,
+    "latest": "2026-12-02",
+    "count": 6850,
     "history_complete": true
   },
   "north_rare_earth": {
     "earliest": "2000-01-03",
-    "latest": "2026-11-30",
-    "count": 6644,
+    "latest": "2026-12-02",
+    "count": 6646,
     "history_complete": true
   },
   "iluka": {
     "earliest": "2000-01-03",
-    "latest": "2026-11-30",
-    "count": 6848,
+    "latest": "2026-12-02",
+    "count": 6850,
     "history_complete": true
   },
   "energy_fuels": {
     "earliest": "2007-03-19",
-    "latest": "2026-11-30",
-    "count": 4958,
+    "latest": "2026-12-01",
+    "count": 4959,
     "history_complete": true
   },
   "arafura": {
     "earliest": "2003-11-04",
-    "latest": "2026-11-30",
-    "count": 5847,
+    "latest": "2026-12-02",
+    "count": 5849,
     "history_complete": true
   },
   "hastings": {
     "earliest": "2008-02-20",
-    "latest": "2026-11-30",
-    "count": 4752,
+    "latest": "2026-12-02",
+    "count": 4754,
     "history_complete": true
   },
   "vital": {
     "earliest": "2005-10-10",
-    "latest": "2026-11-30",
-    "count": 5349,
+    "latest": "2026-12-02",
+    "count": 5351,
     "history_complete": true
   },
   "pensana": {
     "earliest": "2020-07-06",
-    "latest": "2026-11-30",
-    "count": 1619,
+    "latest": "2026-12-01",
+    "count": 1620,
     "history_complete": true
   },
   "rainbow": {
     "earliest": "2017-01-30",
-    "latest": "2026-11-30",
-    "count": 2486,
+    "latest": "2026-12-01",
+    "count": 2487,
     "history_complete": true
   },
   "ucore": {
     "earliest": "2007-10-25",
-    "latest": "2026-11-30",
-    "count": 4793,
+    "latest": "2026-12-01",
+    "count": 4794,
     "history_complete": true
   },
   "shenghe": {
     "earliest": "2003-05-29",
-    "latest": "2026-11-30",
-    "count": 5756,
+    "latest": "2026-12-02",
+    "count": 5758,
     "history_complete": true
   },
   "neo": {
     "earliest": "2017-12-08",
-    "latest": "2026-11-30",
-    "count": 2252,
+    "latest": "2026-12-01",
+    "count": 2253,
     "history_complete": true
   },
   "asm": {
@@ -85,14 +85,14 @@
   },
   "china_rare_earth": {
     "earliest": "2000-01-04",
-    "latest": "2026-11-27",
-    "count": 6706,
+    "latest": "2026-12-01",
+    "count": 6708,
     "history_complete": true
   },
   "etf_remx": {
     "earliest": "2010-10-28",
-    "latest": "2026-11-30",
-    "count": 4046,
+    "latest": "2026-12-01",
+    "count": 4047,
     "history_complete": true
   }
 }
