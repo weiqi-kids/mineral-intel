@@ -1,0 +1,144 @@
+{
+  "date": "2026-12-03",
+  "generated_at": "2026-12-03T09:39:49.052152Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "unknown-2026-12-03-003",
+      "importance_score": 0.65,
+      "importance_reasons": [
+        "情緒極端"
+      ],
+      "title": "Leading Edge Materials Sets 2027 Path to Updated PFS & Permit for Norra Kärr Rare Earths - Crux Investor",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 1.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQYmpZNzBYOFJ5R1BId3F0dEJ6TFBzd3VtUU81VzR0cE1LaGZXVXJfUlBLcUcwS0lFNDlZbklQSXdGeG1lMHlQSVBYUFhqVzZudll6UjFXLUZFOE5QMFF2dWVZUnJsdDJ6UnV2UDZ2MGNleWx2ZjBlc09id1F5b1RIWm14VGpsWjVnY2JJTlRuUDJyQmh5aEoxaWRhbkc4QlZDeDhSckJSVXhZSGRHdVozOXktMGhOX0tndUoxT2N3?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "unknown-2026-12-03-001",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "3 ASX Critical Minerals Stocks Gain Interest Today – Here's Why: SLB, VML and AM7 - Kalkine",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "critical_mineral_policy",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQUGU5NzNmeTdZNVh6NE4yRDZheE9sSG5rSVl3LXk1UjBXaXJoQzY5TmoyQ2pJN3FCSkhjT195YjZQSERVU2tGa2N5VGc4NDV3cG4zbHMtdktsWXBzUVQ1WTJKWGVVQmRKYmR6cWlLbmI0SjFITndYOVhLUmxjckIyN2dvMFVLRWdYN0Y4Z3pWa2pKSmZ1bVZDcnpLaXdnTS1FSzgtRVhhNTNXQkpvLUYyWA?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "unknown-2026-12-03-002",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Indonesia discovers rare earth reserves worth over $200 billion, president says - Mining Weekly",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUms0R1JWdld6bk1xcDlIb2ZPbFRQbUhnX0NETU1qVVNhekJrRy1weWl3dDFqQ1NXUHVfYl9GZTc3TU1yT0xFZ0xhUWhDS25Wd09uTzROa2Exb09GTkJTSlV0Zld3d05XN2ZOWE9wcm40UDdxRmNlSkFKUndqcWRuMU9VN2hZaUtfeENlZTVUVXRmX0hqVlhPaWthT0VEX2xhcVRnTG5NUkF4dE80TnV5Z1lpNVEzdV9WcWV0R19fakVhYWM?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "critical_mineral_policy": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "industry_general": {
+      "today": 3,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.33,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 3,
+    "sentiment_distribution": {
+      "positive": 1,
+      "neutral": 2,
+      "negative": 0
+    },
+    "top_companies": [],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 3
+      },
+      {
+        "id": "critical_mineral_policy",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 340,
+    "dup_title": 162,
+    "too_old": 106,
+    "gate1_blocked": 30,
+    "gate2_blocked": 13,
+    "passed": 29,
+    "pass_rate": "16.3%",
+    "gate2_block_rate": "7.3%",
+    "gate2_samples": [
+      "Lynas Corporation Limited (LYC.AX) stock price, news, quote and history - Yahoo Finance UK",
+      "Why Are Vital Metals (ASX:VML) Shares Surging Today? - Kalkine",
+      "Ucore Rare Metals Inc. (U9UA.F) Seasonal returns chart - Yahoo Finance UK",
+      "Ucore Rare Metals Inc (U9UA.HA) options chain - Yahoo Finance UK",
+      "Ucore Rare Metals Inc (U9UA.HM) stock price, news, quote and history - Yahoo Finance Australia"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 3 則事件，焦點為礦業產業通用、關鍵礦物政策相關動態：「Leading Edge Materials Sets 2027 Path to Updated PFS & Pe...」。整體情緒偏正面，市場信心回溫。",
+    "signals": [
+      {
+        "text": "Leading Edge Materials Sets 2027 Path to Updated PFS & Permit for Norra Kärr ...（礦業產業通用）",
+        "level": "green"
+      },
+      {
+        "text": "3 ASX Critical Minerals Stocks Gain Interest Today – Here's Why: SLB, VML and...（關鍵礦物政策、礦業產業通用）",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

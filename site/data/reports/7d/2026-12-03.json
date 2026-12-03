@@ -1,0 +1,156 @@
+{
+  "date": "2026-12-03",
+  "date_range": {
+    "start": "2026-11-27",
+    "end": "2026-12-03"
+  },
+  "generated_at": "2026-12-03T09:39:49.195915Z",
+  "highlights": [
+    {
+      "rank": 1,
+      "type": "top_event",
+      "event_id": "energy_fuels-2026-11-29-002",
+      "date": "2026-11-29",
+      "title": "Energy Fuels closes $243M ASM deal to build rare-earth supply chain - Dealroom",
+      "importance_score": 0.7
+    }
+  ],
+  "anomalies_7d": [],
+  "topic_7d_summary": {
+    "industry_general": {
+      "this_week": 54,
+      "last_week": 86,
+      "week_over_week_change": "-37%",
+      "sentiment_this_week": 0.04
+    },
+    "critical_mineral_policy": {
+      "this_week": 5,
+      "last_week": 7,
+      "week_over_week_change": "-29%",
+      "sentiment_this_week": 0.0
+    },
+    "magnet_supply": {
+      "this_week": 2,
+      "last_week": 0,
+      "week_over_week_change": "N/A",
+      "sentiment_this_week": 0.25
+    },
+    "china_export_control": {
+      "this_week": 1,
+      "last_week": 3,
+      "week_over_week_change": "-67%",
+      "sentiment_this_week": 0.0
+    }
+  },
+  "company_7d_summary": {
+    "lynas": {
+      "event_count": 4,
+      "sentiment_avg": 0.38,
+      "rank": 1
+    },
+    "hastings": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 4
+    },
+    "ucore": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 5
+    },
+    "energy_fuels": {
+      "event_count": 3,
+      "sentiment_avg": 0.0,
+      "rank": 2
+    },
+    "asm": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 6
+    },
+    "arafura": {
+      "event_count": 3,
+      "sentiment_avg": 0.0,
+      "rank": 3
+    },
+    "shenghe": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 7
+    },
+    "vital": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 8
+    },
+    "mp_materials": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 9
+    }
+  },
+  "comparisons": {
+    "vs_last_week": {
+      "event_count": {
+        "this": 125,
+        "last": 158,
+        "change_pct": -20.9
+      }
+    }
+  },
+  "daily_breakdown": [
+    {
+      "date": "2026-11-27",
+      "event_count": 28,
+      "sentiment_avg": -0.02
+    },
+    {
+      "date": "2026-11-28",
+      "event_count": 8,
+      "sentiment_avg": 0.06
+    },
+    {
+      "date": "2026-11-29",
+      "event_count": 4,
+      "sentiment_avg": 0.0
+    },
+    {
+      "date": "2026-11-30",
+      "event_count": 33,
+      "sentiment_avg": 0.02
+    },
+    {
+      "date": "2026-12-01",
+      "event_count": 25,
+      "sentiment_avg": 0.0
+    },
+    {
+      "date": "2026-12-02",
+      "event_count": 24,
+      "sentiment_avg": 0.02
+    },
+    {
+      "date": "2026-12-03",
+      "event_count": 3,
+      "sentiment_avg": 0.33
+    }
+  ],
+  "llm_analysis": {
+    "summary": "本週（2026-11-27 ~ 2026-12-03）共 125 則事件，重點為「Energy Fuels closes $243M ASM deal to build rar...」。萊納斯表現正面，整體氣氛穩健。",
+    "watchlist": [
+      {
+        "company": "萊納斯",
+        "reason": "本週出現 4 則相關事件，為高關注企業，動態頻繁。"
+      },
+      {
+        "company": "Energy Fuels",
+        "reason": "本週出現 3 則相關事件，為高關注企業，動態頻繁。"
+      },
+      {
+        "company": "Arafura Rare Earths",
+        "reason": "本週出現 3 則相關事件，為高關注企業，動態頻繁。"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
