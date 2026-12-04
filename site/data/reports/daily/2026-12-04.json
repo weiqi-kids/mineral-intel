@@ -1,0 +1,194 @@
+{
+  "date": "2026-12-04",
+  "generated_at": "2026-12-04T16:33:53.777026Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "lynas-2026-12-04-001",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Lynas Rare Earths (ASX:LYC) Maps Out Its Next Stage of Heavy Rare Earth Production - Kalkine",
+      "companies": [
+        "lynas"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPRHhrLW5JYWlRQ05wNXRFQU52Y1NwNGV5VVBOUkVmNHFfVUtBdExJaHhOa3o4NkNiby04eDBSaGVfcGpCUTlQWWlYX25UV2FNZ1RkMW5laFotOXhMNlEyUGRQOFpZbUhjOWUweXhpcUlHQzVwdkk4YzRkV3hhUFFROHJ3dGZpa0hrSDRCZDE2NHNieHpoU0hTYnE4Wkp2UzJfV0lZRjRKNUI2cWxGbGoxUDhPSDk?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "arafura-2026-12-04-002",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Arafura Rare Earths (ASX:ARU): Rare Earths Developer Moves Nolans Funding Into Focus - Kalkine Media",
+      "companies": [
+        "arafura"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPYUFKZWltbUlreVItSkdJMkdlM0NJR0VxMWotczZ4cG90ekxyeGlKVElIY1ZrZzlJbzdic0pkaWlSU3BjZ3dVR2c3eVctdU5tUDhrUzNveXA3Z3NYd0Q3MkVFbTJzeTkyc0dwM0xESThrU0U1N3hJYUVPT1Rsd0pMVUg5SEc2R0RqV2NJNENDdXlHSTJlNm1reklSWDl1S3IzUDZZTlhiVlBxd1RpQk9QZFNTZjJ3OWlTRzdqeFFhYXhyMUd5YkxGZ2ozUkFGd2FK?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "unknown-2026-12-04-003",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Op-Ed: Saudi Arabia and Aramco’s next frontier should be mining",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://www.mining.com/op-ed-saudi-arabia-and-aramcos-next-frontier-should-be-mining/"
+    },
+    {
+      "rank": 4,
+      "event_id": "unknown-2026-12-04-004",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Investors slash copper bets by $9.7 billion in eight weeks",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://www.mining.com/investors-slash-copper-bets-by-9-7-billion-in-eight-weeks/"
+    },
+    {
+      "rank": 5,
+      "event_id": "unknown-2026-12-04-005",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Santacruz keys on Mexico with Southern Silver deal",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.5
+      },
+      "source_url": "https://www.northernminer.com/news/santacruz-expands-mexico-push-with-205m-southern-silver-deal/1003898640/"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "industry_general": {
+      "today": 13,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.04,
+      "sentiment_7d_avg": null
+    },
+    "critical_mineral_policy": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 13,
+    "sentiment_distribution": {
+      "positive": 1,
+      "neutral": 12,
+      "negative": 0
+    },
+    "top_companies": [
+      {
+        "id": "lynas",
+        "count": 1
+      },
+      {
+        "id": "arafura",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 13
+      },
+      {
+        "id": "critical_mineral_policy",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 343,
+    "dup_title": 140,
+    "too_old": 123,
+    "gate1_blocked": 28,
+    "gate2_blocked": 16,
+    "passed": 36,
+    "pass_rate": "17.7%",
+    "gate2_block_rate": "7.9%",
+    "gate2_samples": [
+      "Lynas Corporation Limited (LYC.AX) stock price, news, quote and history - Yahoo Finance UK",
+      "Why Are Vital Metals (ASX:VML) Shares Surging Today? - Kalkine",
+      "Ucore Rare Metals Inc. (UURAF) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "Ucore Rare Metals Inc. (U9UA.F) Seasonal returns chart - Yahoo Finance UK",
+      "Ucore Rare Metals Inc (U9UA.HA) options chain - Yahoo Finance UK"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 13 則事件，焦點為萊納斯、Arafura Rare Earths相關動態：「Lynas Rare Earths (ASX:LYC) Maps Out Its Next Stage of He...」。整體情緒偏正面，市場信心回溫。",
+    "signals": [
+      {
+        "text": "Lynas Rare Earths (ASX:LYC) Maps Out Its Next Stage of Heavy Rare Earth Produ...（礦業產業通用）",
+        "level": "green"
+      },
+      {
+        "text": "Arafura Rare Earths (ASX:ARU): Rare Earths Developer Moves Nolans Funding Int...（礦業產業通用）",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

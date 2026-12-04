@@ -1,0 +1,16 @@
+{
+  "total_raw": 343,
+  "dup_title": 140,
+  "no_date": 0,
+  "too_old": 123,
+  "gate1_fail": 28,
+  "gate2_fail": 16,
+  "passed": 36,
+  "gate2_samples": [
+    "Lynas Corporation Limited (LYC.AX) stock price, news, quote and history - Yahoo Finance UK",
+    "Why Are Vital Metals (ASX:VML) Shares Surging Today? - Kalkine",
+    "Ucore Rare Metals Inc. (UURAF) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+    "Ucore Rare Metals Inc. (U9UA.F) Seasonal returns chart - Yahoo Finance UK",
+    "Ucore Rare Metals Inc (U9UA.HA) options chain - Yahoo Finance UK"
+  ]
+}

@@ -1,5 +1,244 @@
 [
   {
+    "id": "lynas-2026-12-04-001",
+    "date": "2026-12-04",
+    "companies": [
+      "lynas"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Lynas Rare Earths (ASX:LYC) Maps Out Its Next Stage of Heavy Rare Earth Production - Kalkine",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxPRHhrLW5JYWlRQ05wNXRFQU52Y1NwNGV5VVBOUkVmNHFfVUtBdExJaHhOa3o4NkNiby04eDBSaGVfcGpCUTlQWWlYX25UV2FNZ1RkMW5laFotOXhMNlEyUGRQOFpZbUhjOWUweXhpcU",
+    "sources": [
+      {
+        "name": "lynas",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPRHhrLW5JYWlRQ05wNXRFQU52Y1NwNGV5VVBOUkVmNHFfVUtBdExJaHhOa3o4NkNiby04eDBSaGVfcGpCUTlQWWlYX25UV2FNZ1RkMW5laFotOXhMNlEyUGRQOFpZbUhjOWUweXhpcUlHQzVwdkk4YzRkV3hhUFFROHJ3dGZpa0hrSDRCZDE2NHNieHpoU0hTYnE4Wkp2UzJfV0lZRjRKNUI2cWxGbGoxUDhPSDk?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "arafura-2026-12-04-002",
+    "date": "2026-12-04",
+    "companies": [
+      "arafura"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Arafura Rare Earths (ASX:ARU): Rare Earths Developer Moves Nolans Funding Into Focus - Kalkine Media",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0AFBVV95cUxPYUFKZWltbUlreVItSkdJMkdlM0NJR0VxMWotczZ4cG90ekxyeGlKVElIY1ZrZzlJbzdic0pkaWlSU3BjZ3dVR2c3eVctdU5tUDhrUzNveXA3Z3NYd0Q3MkVFbTJzeTkyc0dwM0xEST",
+    "sources": [
+      {
+        "name": "arafura",
+        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPYUFKZWltbUlreVItSkdJMkdlM0NJR0VxMWotczZ4cG90ekxyeGlKVElIY1ZrZzlJbzdic0pkaWlSU3BjZ3dVR2c3eVctdU5tUDhrUzNveXA3Z3NYd0Q3MkVFbTJzeTkyc0dwM0xESThrU0U1N3hJYUVPT1Rsd0pMVUg5SEc2R0RqV2NJNENDdXlHSTJlNm1reklSWDl1S3IzUDZZTlhiVlBxd1RpQk9QZFNTZjJ3OWlTRzdqeFFhYXhyMUd5YkxGZ2ozUkFGd2FK?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-04-003",
+    "date": "2026-12-04",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Op-Ed: Saudi Arabia and Aramco’s next frontier should be mining",
+    "summary": "To be a global mining leader, Saudi Arabia can learn from other resource-rich nations, with Aramco as its key asset.",
+    "sources": [
+      {
+        "name": "mining_com",
+        "url": "https://www.mining.com/op-ed-saudi-arabia-and-aramcos-next-frontier-should-be-mining/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-04-004",
+    "date": "2026-12-04",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Investors slash copper bets by $9.7 billion in eight weeks",
+    "summary": "The speculative retreat ranks as the second-largest since 2006, highlighting the growing financial influence on copper.\n",
+    "sources": [
+      {
+        "name": "mining_com",
+        "url": "https://www.mining.com/investors-slash-copper-bets-by-9-7-billion-in-eight-weeks/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-04-005",
+    "date": "2026-12-04",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "Santacruz keys on Mexico with Southern Silver deal",
+    "summary": "<p>Santacruz Silver Mining (TSX: SCZ; Nasdaq: SCZM) agreed to buy Southern Silver Exploration (TSXV: SSV; US-OTC: SSVFF) for about $205 million (US$143 million) in stock,...</p>\n<p>The post <a href=\"h",
+    "sources": [
+      {
+        "name": "northern_miner",
+        "url": "https://www.northernminer.com/news/santacruz-expands-mexico-push-with-205m-southern-silver-deal/1003898640/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-04-006",
+    "date": "2026-12-04",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "West turns mineral security into buying rules",
+    "summary": "<p>Western governments enter 2027 as buyers as well as backers of mineral projects outside China. Canada has signed for seven years of Quebec graphite, and...</p>\n<p>The post <a href=\"https://www.nort",
+    "sources": [
+      {
+        "name": "northern_miner",
+        "url": "https://www.northernminer.com/news/west-turns-mineral-security-into-buying-rules/1003898659/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-04-007",
+    "date": "2026-12-04",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Funds cut copper exposure as prices retreat",
+    "summary": "<p>Investment funds cut the value of their net bullish copper positions by more than two-thirds over eight weeks as prices retreated, according to an analysis...</p>\n<p>The post <a href=\"https://www.n",
+    "sources": [
+      {
+        "name": "northern_miner",
+        "url": "https://www.northernminer.com/news/funds-cut-copper-exposure-as-prices-retreat/1003898672/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-04-008",
+    "date": "2026-12-04",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Chile restores permit for $3.5B Collahuasi expansion",
+    "summary": "<p>Chile has restored environmental approval for a desalination plant at the $3.5-billion (C$5-billion) Collahuasi copper mine expansion, removing a major hurdle to recovering production at...</p>\n<p>",
+    "sources": [
+      {
+        "name": "northern_miner",
+        "url": "https://www.northernminer.com/news/chile-restores-permit-for-3-5b-collahuasi-expansion/1003898633/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-04-009",
+    "date": "2026-12-04",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Indonesia discovers over $200 billion in rare earth reserves, Prabowo says - CNBC",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE84QnI5Wk9Rd0kxcUJEamJZS2JwWXFQRVZmRHFheTZnNHRKaXBXNUNEYURqS0diNW5zaVlydmlxSEdYZG5wMjRBci1oZWo0SkJVb25aRHJqU1BJNmY1SXAyYXgwdy1XbUk2eUxLbDJ1U2",
+    "sources": [
+      {
+        "name": "google_rare_earth",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE84QnI5Wk9Rd0kxcUJEamJZS2JwWXFQRVZmRHFheTZnNHRKaXBXNUNEYURqS0diNW5zaVlydmlxSEdYZG5wMjRBci1oZWo0SkJVb25aRHJqU1BJNmY1SXAyYXgwdy1XbUk2eUxLbDJ1U21LWkN2Y2VGeXp3aE5aT2_SAYQBQVVfeXFMT0FMTGtfUUdFSndRSjFJNzQ1bG4zZ0hPQWd1WDM4bUFxNjFjZEp1YjU4ZWMxYmxfak9uSEpuSFNYZ0Q0OXEyY1NiX0VCZzF4T2E2NjdSUzVvTTFiNkVUdnZHSlFydjN3NUl3a05vV3FQVVhkMVVYYWhvZDNWZVpocXIzWDlp?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-04-010",
+    "date": "2026-12-04",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Greenland Mines sees value in its Sarfartoq project amid widening rare earth deficit, supply risks - Mining Weekly",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi3gFBVV95cUxNSFRJWmNpdjBYNllHZUdyam1jTnYxRVNCNkwyUkZpOWxVbHhEd2lfRGtZSTFVbDJjbkg3aG4tUm44eEZDQ051R3d0eXA0Q2JncTZ1VWFsMC03UnhuNWVFY2hzdVE1WmpZYnk1bnBNcE",
+    "sources": [
+      {
+        "name": "google_rare_earth",
+        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNSFRJWmNpdjBYNllHZUdyam1jTnYxRVNCNkwyUkZpOWxVbHhEd2lfRGtZSTFVbDJjbkg3aG4tUm44eEZDQ051R3d0eXA0Q2JncTZ1VWFsMC03UnhuNWVFY2hzdVE1WmpZYnk1bnBNcEZmdUtGS1ZkQWVDNDZsVXkyV1BqUWVDTG9GY0RJRnExWGUxbEVpQkdHeTd4eXZUZlR0azdtenEyUW1HTXdYRE1xOC1iVFpTM3RPWW9ERzJyd3A2VmFmNTRkZUVEWHdITWk4YWNqVVNua3ppSlpzRkE?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-04-011",
+    "date": "2026-12-04",
+    "companies": [],
+    "topics": [
+      "critical_mineral_policy",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Indonesia Reports Major Rare Earth Find as Critical Minerals Race Intensifies - kaohoon international",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiY0FVX3lxTE5qS214eVZJTVdTSlZKTVpuVUctejF1cmZUMmlkU0Q2R2JNa3NsTTgwdTd0cnp4d1FGQjVPUFEwY0hoQXcxVk5OVEJHOUtMWUlPVGNfOUowQ2NhZzloYlFRRVFzSQ?oc=5\" target=\"_",
+    "sources": [
+      {
+        "name": "google_rare_earth",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5qS214eVZJTVdTSlZKTVpuVUctejF1cmZUMmlkU0Q2R2JNa3NsTTgwdTd0cnp4d1FGQjVPUFEwY0hoQXcxVk5OVEJHOUtMWUlPVGNfOUowQ2NhZzloYlFRRVFzSQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-04-012",
+    "date": "2026-12-04",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Eclipse and Traxys sign MoU for Greenland rare earths project - Mining Technology",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxQaGg0ajFXeFJ1WUEzTnhnOERUTFV4aHlHeUJoOXJUZDRyNmMtTkp5aHVRRk1CQjFITlNjNUdqaXRzcnFqd3ViMXQtODBGUDAxUWxqb1JJZnE1aGk4R0VNQm5wYWxEdHdjUkcwUG9aal",
+    "sources": [
+      {
+        "name": "google_rare_earth",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQaGg0ajFXeFJ1WUEzTnhnOERUTFV4aHlHeUJoOXJUZDRyNmMtTkp5aHVRRk1CQjFITlNjNUdqaXRzcnFqd3ViMXQtODBGUDAxUWxqb1JJZnE1aGk4R0VNQm5wYWxEdHdjUkcwUG9aalVaNUlBWGlXSExSZjNoOS1CekhTaFNOQWs?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-04-013",
+    "date": "2026-12-04",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Op-Ed: Saudi Arabia and Aramco’s next frontier should be mining - Mining.com",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxQaW11SENoNmZPeWN3VDlUTm1SZnVSSThDcm81VERMbERXbGZiR01xejRlR3NxcW9sMm9oWVNoaGVlWUZJQ1dCRnNHS25jU2VuUE0wZXZoNU1Damo1V0lISUlSQVZjTXBuLWRrdlNhbn",
+    "sources": [
+      {
+        "name": "google_rare_earth",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQaW11SENoNmZPeWN3VDlUTm1SZnVSSThDcm81VERMbERXbGZiR01xejRlR3NxcW9sMm9oWVNoaGVlWUZJQ1dCRnNHS25jU2VuUE0wZXZoNU1Damo1V0lISUlSQVZjTXBuLWRrdlNhbnZPOHh3UXQtU3NVdTh1Q0dJMTJhekVkQVg1bUd2NXBn?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "unknown-2026-12-03-001",
     "date": "2026-12-03",
     "companies": [],
@@ -50,6 +289,320 @@
       {
         "name": "google_rare_earth",
         "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQYmpZNzBYOFJ5R1BId3F0dEJ6TFBzd3VtUU81VzR0cE1LaGZXVXJfUlBLcUcwS0lFNDlZbklQSXdGeG1lMHlQSVBYUFhqVzZudll6UjFXLUZFOE5QMFF2dWVZUnJsdDJ6UnV2UDZ2MGNleWx2ZjBlc09id1F5b1RIWm14VGpsWjVnY2JJTlRuUDJyQmh5aEoxaWRhbkc4QlZDeDhSckJSVXhZSGRHdVozOXktMGhOX0tndUoxT2N3?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "lynas-2026-12-03-004",
+    "date": "2026-12-03",
+    "companies": [
+      "lynas"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Lynas Rare Earths (ASX:LYC): Moving From Expansion Spending to Operating Performance - Kalkine",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxQYnVsNWlfM3hoUEU3SGg1NUxGaWs2ODQ5d1ZqdlZ4RDFFb1ZBcmx0VVAweXUwVUJYeHNNN0RINDVuclp6RXhVYlZoajhSUG9UWVkwOFEteEt4a0VtRHNCUks4SW5PQkNJcHdWLTVaOW",
+    "sources": [
+      {
+        "name": "lynas",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQYnVsNWlfM3hoUEU3SGg1NUxGaWs2ODQ5d1ZqdlZ4RDFFb1ZBcmx0VVAweXUwVUJYeHNNN0RINDVuclp6RXhVYlZoajhSUG9UWVkwOFEteEt4a0VtRHNCUks4SW5PQkNJcHdWLTVaOWJTOFltN1RHZWJVZEpaMFNmR1otQU8wZ0RyM3V5MGd0bURteUlpR0pFMzB1cDl2bkRJdjhGZ1lUck9aaTlpZGhSMy0zVW9zUQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-03-005",
+    "date": "2026-12-03",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Northern Rare Earth Cooling Bedding Textiles Explained - Rare Earth Exchanges",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMifkFVX3lxTFBXWXF0VXFHN3BWbG0ycXFGWUdYVDJHX3RzRzRpdUpJeE5KRkdtUmVON05HWjUzR0QxbG1XSm9ZMlNiTDFTZnJYRUR1MTRjNExmVGFtVTlKRFdrazBJSUNvcFhKN2c2TXMzVjJQUDhsT3",
+    "sources": [
+      {
+        "name": "north_rare_earth",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBXWXF0VXFHN3BWbG0ycXFGWUdYVDJHX3RzRzRpdUpJeE5KRkdtUmVON05HWjUzR0QxbG1XSm9ZMlNiTDFTZnJYRUR1MTRjNExmVGFtVTlKRFdrazBJSUNvcFhKN2c2TXMzVjJQUDhsT3BHelZvTVlTYTd0SHI1dw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "arafura-2026-12-03-006",
+    "date": "2026-12-03",
+    "companies": [
+      "arafura"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Arafura Rare Earths Issues 11.53 Million Performance Rights to Staff and KMP on 2 December 2026 - Kalkine",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0gFBVV95cUxPNGQwd0xzTDJwc25XUTgzNGxJX3ZoZmhOc3BkNE82eFRISmg1TEo5UV91UFIxRjhqZi16RWNYLTR3RlBaMkdmeGdPRkxHeHoyUXVOR3ZieGxqVFN3MnpFSmNCZUpacVlNWEV0WGZoMH",
+    "sources": [
+      {
+        "name": "arafura",
+        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPNGQwd0xzTDJwc25XUTgzNGxJX3ZoZmhOc3BkNE82eFRISmg1TEo5UV91UFIxRjhqZi16RWNYLTR3RlBaMkdmeGdPRkxHeHoyUXVOR3ZieGxqVFN3MnpFSmNCZUpacVlNWEV0WGZoMHVmTUNneUhBbmN1MVpNYUthWmdMVFcxNUhQOWIwYU1wUk9seUprd2FqUWhPNndyaDJNYVY5UkRRVXpQdkRnRnBMMVhBS2tLRUVnOEJnUDhDbjlPenhyQTZDWVBneFpBOHVrUWc?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "ucore-2026-12-03-007",
+    "date": "2026-12-03",
+    "companies": [
+      "ucore"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Ucore Rare Metals Stock Gains Momentum as Rare Earth Supply Chain Outlook Strengthens - kalkine.ca",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxQVjB0YmVRd3dJSnM1Wk9McDVBZkpHcXVZUzVjWkFBM0ZmVzkxUm5XS0RIaWhUV3I4RkVaQlFLVEN6QjdUZnQydjU5a1ZjTzdfdlRTQTFLaHVEdHB1ZVNWRmhIbnBWa0E5QllUQTZRWj",
+    "sources": [
+      {
+        "name": "ucore",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVjB0YmVRd3dJSnM1Wk9McDVBZkpHcXVZUzVjWkFBM0ZmVzkxUm5XS0RIaWhUV3I4RkVaQlFLVEN6QjdUZnQydjU5a1ZjTzdfdlRTQTFLaHVEdHB1ZVNWRmhIbnBWa0E5QllUQTZRWjNUZjFaSC1abVRaNW82ZFdDbWM4d1lrZjBmX0VHeHY3SmZjNEtlZkVLQ0lVUGk4Szg1UEI2ZXVOSGhseGZ4YkU2OXVLZEVNRjA?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-03-008",
+    "date": "2026-12-03",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Alaska judge upholds US Environmental Protection Agency’s Pebble mine veto",
+    "summary": "For more than two decades, the miner has been looking to develop the project, touted as one of the world’s largest copper-gold-molybdenum resources.",
+    "sources": [
+      {
+        "name": "mining_com",
+        "url": "https://www.mining.com/alaska-judge-upholds-us-environmental-protection-agencys-pebble-mine-veto/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-03-009",
+    "date": "2026-12-03",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Cleveland-Cliffs CEO hands reins to son",
+    "summary": "Lourenco Goncalves transformed the iron ore pellet supplier into North America’s largest flat-rolled steelmaker. ",
+    "sources": [
+      {
+        "name": "mining_com",
+        "url": "https://www.mining.com/cleveland-cliffs-ceo-hands-reins-to-son/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-03-010",
+    "date": "2026-12-03",
+    "companies": [],
+    "topics": [
+      "critical_mineral_policy",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Brazil’s Lula to appoint former chief of staff as mines and energy minister",
+    "summary": "The move comes as Brazil seeks greater control over its the critical minerals global sphere.",
+    "sources": [
+      {
+        "name": "mining_com",
+        "url": "https://www.mining.com/brazils-lula-to-appoint-former-chief-of-staff-as-mines-and-energy-minister/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-03-011",
+    "date": "2026-12-03",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Met coal miners plan 50% capacity boost despite green shift: report",
+    "summary": "Mongolia’s mining boom offsets a retreat in Australia, while emerging ironmaking technologies threaten long-term demand.",
+    "sources": [
+      {
+        "name": "mining_com",
+        "url": "https://www.mining.com/met-coal-miners-plan-50-capacity-boost-despite-green-shift-report/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-03-012",
+    "date": "2026-12-03",
+    "companies": [],
+    "topics": [
+      "critical_mineral_policy",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "KoBold, Lifezone join forces on Burundi nickel project",
+    "summary": " The US-backed partnership could help unlock a major East African deposit and strengthen Western critical mineral supply chains.\n",
+    "sources": [
+      {
+        "name": "mining_com",
+        "url": "https://www.mining.com/kobold-lifezone-join-forces-on-burundi-nickel-project/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-03-013",
+    "date": "2026-12-03",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Asteroid riches may be no match for Earth’s mineral wealth",
+    "summary": "Only a handful of elements reach or exceed concentrations found in terrestrial ores, report finds. ",
+    "sources": [
+      {
+        "name": "mining_com",
+        "url": "https://www.mining.com/asteroid-riches-may-be-no-match-for-earths-mineral-wealth/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-03-014",
+    "date": "2026-12-03",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "London Symposium: Atlantic Canada eyes antimony hub",
+    "summary": "<p>LONDON &#8212; Atlantic Canada is looking to revive its century-old antimony mining industry and develop regional processing to help secure Western supplies of the defence...</p>\n<p>The post <a hre",
+    "sources": [
+      {
+        "name": "northern_miner",
+        "url": "https://www.northernminer.com/news/london-symposium-atlantic-canada-eyes-antimony-hub/1003898589/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-03-015",
+    "date": "2026-12-03",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Troilus lines up $455M fleet for gold-copper mine",
+    "summary": "<p>Developer Troilus Mining (TSX: TLG; US-OTC: CHXMF) unveiled plans to spend $455 million (US$318 million) on a mining fleet for its namesake gold-copper project in...</p>\n<p>The post <a href=\"https:",
+    "sources": [
+      {
+        "name": "northern_miner",
+        "url": "https://www.northernminer.com/news/troilus-lines-up-455m-fleet-for-gold-copper-mine/1003898600/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-03-016",
+    "date": "2026-12-03",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "IMC lifts Brazil rare earth resource by 76%",
+    "summary": "<p>IMC Rare Earths (NYSE-A: IMC) increased the mineral resource at its Itarantim ionic adsorption clay project in Brazil by 76% to 1.93 billion tonnes, including...</p>\n<p>The post <a href=\"https://ww",
+    "sources": [
+      {
+        "name": "northern_miner",
+        "url": "https://www.northernminer.com/news/imc-lifts-brazil-rare-earth-resource-by-76/1003898611/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-03-017",
+    "date": "2026-12-03",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Sponsored London Symposium video: Amex builds Perron ramp for bulk sample",
+    "summary": "<p>Amex Gold Mining Vice President of Corporate Development Wanda Cutler in conversation with The Northern Miner Editor-in-Chief Colin McClelland. This sponsored video is PROMOTED CONTENT...</p>\n<p>Th",
+    "sources": [
+      {
+        "name": "northern_miner",
+        "url": "https://www.northernminer.com/precious-metals/sponsored-london-symposium-video-amex-builds-perron-ramp-for-bulk-sample/1003898623/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-03-018",
+    "date": "2026-12-03",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Red metal surplus masks a fight for supply",
+    "summary": "<p>Copper enters 2027 with forecasts of a larger global surplus and persistent shortages in the places consumers need metal. The outcome depends as much on...</p>\n<p>The post <a href=\"https://www.nort",
+    "sources": [
+      {
+        "name": "northern_miner",
+        "url": "https://www.northernminer.com/news/red-metal-surplus-masks-a-fight-for-supply/1003898574/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-03-019",
+    "date": "2026-12-03",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Integrated Monte Alto and Camaçari rare earths project, Brazil - Mining Weekly",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxNRXl0VU5UYzJXak9SdFVnMlE1Ym9JNll5eVJCRU5aS0E3ZmN2Q01MQXRtNGRkYXJ1alREVnBxbjdXMkt2X3F2blZUZUFrdGFwd29GVTRwVmdVenJvUTI2Rm9EbDVic2JHNVdnVWhVNG",
+    "sources": [
+      {
+        "name": "google_rare_earth",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNRXl0VU5UYzJXak9SdFVnMlE1Ym9JNll5eVJCRU5aS0E3ZmN2Q01MQXRtNGRkYXJ1alREVnBxbjdXMkt2X3F2blZUZUFrdGFwd29GVTRwVmdVenJvUTI2Rm9EbDVic2JHNVdnVWhVNGtCcUg2blN4LWx2dWMzajFEbnlzYzlsRTM1RTkwVUNXNU5ZM3AwLU9CTEk1dHV2U2lnSE10c3JteWZRZS11?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-03-020",
+    "date": "2026-12-03",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Asteroid riches may be no match for Earth’s mineral wealth - Mining.com",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxORWM3TkVLZkMwcUc0cWRhbklqa3pkSGlaZlFKRjU5QWJNbTBSMjZmVnhrbDJlT1AtSUp4Z3ZZU2hJaDFFOWo0NUM1anoydmRxNzkwUnAyT0dZeG9WM1RlTDhCLS10WXlja3dneU50Qj",
+    "sources": [
+      {
+        "name": "google_rare_earth",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxORWM3TkVLZkMwcUc0cWRhbklqa3pkSGlaZlFKRjU5QWJNbTBSMjZmVnhrbDJlT1AtSUp4Z3ZZU2hJaDFFOWo0NUM1anoydmRxNzkwUnAyT0dZeG9WM1RlTDhCLS10WXlja3dneU50QjBacmdQcVRobjUySmlSd1RkTHlBZUVCVFlK?oc=5",
         "type": "rss"
       }
     ]
@@ -497,6 +1050,62 @@
       {
         "name": "google_china_rare_earth",
         "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNSWNSLTFTRThYRzJkTHNBVmRlaWZnZTE1SzRwSHplTFRNWW9NejVTR1drLUE2ZnliUWxpQjNFNDdfTU9QeEQ1bVJPS0x4NGtaQk4yaEI5UTZvcGFuOGR2QWpPUkcyYTIzR01fcXllZVQwdmFfNW5oTERjWl9NQmw1T3FwcDAxZm9pTEU0cEFydFdmdkdrLUxUM3pWVWdzellTN3FpNFJEdlJpN1Nyem1LVjQ1cTktU1BhNEpVQlQ0aEJRWjdjYkpCM1pXa0ZDbzU0dXFfRDJR?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "lynas-2026-12-02-025",
+    "date": "2026-12-02",
+    "companies": [
+      "lynas"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Lynas Rare Earths Cancels 563,973 Performance Rights After Conditions Not Met - Kalkine",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxQN3FYSmgtemFEZERUYWc1azJhcDNTbUlFWlgxTU9NWnRzOHFfcG1odnkyMlNZVXVqNXR4Z2VPTnptSjZJUUlDMWk4bjgyRlFDeWF4dWJiOHc2a1RtMXZkWTJmUnVPUzY0SlJPdGlTMT",
+    "sources": [
+      {
+        "name": "lynas",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQN3FYSmgtemFEZERUYWc1azJhcDNTbUlFWlgxTU9NWnRzOHFfcG1odnkyMlNZVXVqNXR4Z2VPTnptSjZJUUlDMWk4bjgyRlFDeWF4dWJiOHc2a1RtMXZkWTJmUnVPUzY0SlJPdGlTMTk5QmxVUWQ2NnlPLTNqT2FWcXZGVS0zSGs5OWU4WlNCWGFGcDFaV3pGRWxNWjRsY3U4VGhJRjljZS1FZ1cxVDNnVGFKUTJDbDZfZFE?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "ucore-2026-12-02-026",
+    "date": "2026-12-02",
+    "companies": [
+      "ucore"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Ucore Rare Metals Inc (U9UA.HM) Company Profile & Facts - Yahoo Finance - Yahoo! Finance Canada",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTFAwYjVOWFhZakZ1TE1tdEt0S21lWjdXejA3dm1tU2twSFRQQmtUdlhuMVdSOXRDUW5TOHFnR3NaMHBOZi02Y292RF8walhxSkdjb1NMS3Q1MVoyeXJsMnlxdg?oc=5\" target=\"_blan",
+    "sources": [
+      {
+        "name": "ucore",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAwYjVOWFhZakZ1TE1tdEt0S21lWjdXejA3dm1tU2twSFRQQmtUdlhuMVdSOXRDUW5TOHFnR3NaMHBOZi02Y292RF8walhxSkdjb1NMS3Q1MVoyeXJsMnlxdg?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "ucore-2026-12-02-027",
+    "date": "2026-12-02",
+    "companies": [
+      "ucore"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Ucore Rare Metals Inc (U9UA.HM) analyst ratings, estimates and forecasts - Yahoo Finance Australia",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTE5XZThVMTVYY2tUdWc2U1lrUGR2WFJKb0FDV2xXWUk2aHJTaTl0NkZyNzNSMzgwRFlTS0lzaVUxOXQ1VFdraGZoQW1zVzJ4WElrQnIyajI4SVY1OFJadGs3M1lB?oc=5\" target=\"_bl",
+    "sources": [
+      {
+        "name": "ucore",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5XZThVMTVYY2tUdWc2U1lrUGR2WFJKb0FDV2xXWUk2aHJTaTl0NkZyNzNSMzgwRFlTS0lzaVUxOXQ1VFdraGZoQW1zVzJ4WElrQnIyajI4SVY1OFJadGs3M1lB?oc=5",
         "type": "rss"
       }
     ]
@@ -960,6 +1569,60 @@
       {
         "name": "ucore",
         "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBzZXlOSHd1QnJYVFhhQ3NTRGpJSEZaYTJUXy0tUUV1cVdBM0xxcE9UM29xclU5MWNnYWFwX2hJeWlCdTE1UHhra0FTcHk1QWw2TkR6RmN0N2VrMGNVNkRtd3pR?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "neo-2026-12-01-026",
+    "date": "2026-12-01",
+    "companies": [
+      "neo"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Neo Performance Materials Confirms Shareholder Meeting Details and Announces Filing of Meeting Materials - PR Newswire Canada",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi8gFBVV95cUxNRmhqMFVabW5SSHBSODJpbHVEYXdDV2VqUml3XzdkSlFZN2RuR0ZXa1RER0J5ZkREa2tHSk9NNGE0Y0tFb1Zodm1OY0FLR2lyR2JvWlkyX0d3U1RIVHZvTjM0Z2RDMG9VeVBkNXZIM3",
+    "sources": [
+      {
+        "name": "neo",
+        "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNRmhqMFVabW5SSHBSODJpbHVEYXdDV2VqUml3XzdkSlFZN2RuR0ZXa1RER0J5ZkREa2tHSk9NNGE0Y0tFb1Zodm1OY0FLR2lyR2JvWlkyX0d3U1RIVHZvTjM0Z2RDMG9VeVBkNXZIM3B0OG9rR21aa3V0U3NpdndSbWxZeVpmaDNRUzIxMEtMdWtZRVB1OHNjU050N0VRSm1BYnA4NV84MVlSWHJvSXlsY0M3WjRpOW1paFVwWUhJa25yTnFmQm0wb0VTaE5QcEdrTkk5am10WWluc3lhTEtRSmh5Wm81M2dWMkdzaFBWN2F5UQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "neo-2026-12-01-027",
+    "date": "2026-12-01",
+    "companies": [
+      "neo"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Neo Performance Materials Inc (N14.HA) Recent Insider Transactions - Yahoo Finance - Yahoo! Finance Canada",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE5QUGVlNjVld2EzUDlWMXZBR2tZdTBFa2RlSTQtLW9oNXRjblVlV2xoTkQ4ZVBYblVROXF4WjNPM09LRUFUZ2dWMmUyYTV1b2RWX2s1ZjdxNW0xWk5iNzlUUkJGb2N0Wk8zWGxqUERjZk",
+    "sources": [
+      {
+        "name": "neo",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5QUGVlNjVld2EzUDlWMXZBR2tZdTBFa2RlSTQtLW9oNXRjblVlV2xoTkQ4ZVBYblVROXF4WjNPM09LRUFUZ2dWMmUyYTV1b2RWX2s1ZjdxNW0xWk5iNzlUUkJGb2N0Wk8zWGxqUERjZkQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-01-028",
+    "date": "2026-12-01",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "4 Best-Performing Rare Earth Stocks (And Why the Middle East Matters for Rare Earth Miners) - NerdWallet",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE9JWVpRVGFRR3BJLV82cnEyemdKejhJNkdrMGN5UUFjRzVUV2RHQ29vUDB4bGhYU0M5NUtzMzFpS2tWSmlhYnJXZldEdFlvb3dDWXlTLVVlS2lQemRCa2ZRNXVWY2toa2Zhc0xpMw?oc=",
+    "sources": [
+      {
+        "name": "google_rare_earth",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9JWVpRVGFRR3BJLV82cnEyemdKejhJNkdrMGN5UUFjRzVUV2RHQ29vUDB4bGhYU0M5NUtzMzFpS2tWSmlhYnJXZldEdFlvb3dDWXlTLVVlS2lQemRCa2ZRNXVWY2toa2Zhc0xpMw?oc=5",
         "type": "rss"
       }
     ]
