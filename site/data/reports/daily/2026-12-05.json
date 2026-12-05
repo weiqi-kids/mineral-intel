@@ -1,0 +1,193 @@
+{
+  "date": "2026-12-05",
+  "generated_at": "2026-12-05T16:43:42.632513Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "lynas-2026-12-05-001",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Lynas Rare Earths (ASX:LYC) Research Ties Mt Weld To Ancient Continental Breakup - Simply Wall St",
+      "companies": [
+        "lynas"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQS2FhTVc0QUJxVENEYnNFa19oRjc5R0tIQ0J6NE5FbVJvVWswX2JuYTZ0bEVQODJEeWljWUhYenVoM2tRNnlwVG5hWWh4WlNGQjdpWFpjY0hvNjR2VjBKdk1icDRLUU1yQ2NYaHJNa05JcjlQd2hxVy1QZks5M3U2NU5UWFkyT2JBTTNfVkRPZ2E0MWk3b1dpbzRqUFd2NDZsblVyZl9fdFM4N21HeGxrZmxYOEplYnhybGk3T0Y2T1dFRExSZF91OFNwc2lvYWExVTQyam5uNUtXNXFu0gHcAUFVX3lxTFBLYWFNVzRBQnFUQ0Ric0VrX2hGNzlHS0hDQno0TkVtUm9VazBfYm5hNnRsRVA4MkR5aWNZSFh6dWgza1E2eXBUbmFZaHhaU0ZCN2lYWmNjSG82NHZWMEp2TWJwNEtRTXJDY1hock1rTklyOVB3aHFXLVBmSzkzdTY1TlRYWTJPYkFNM19WRE9nYTQxaTdvV2lvNGpQV3Y0NmxuVXJmX190Uzg3bUd4bGtmbFg4SmVieHJsaTdPRjZPV0VETFJkX3U4U3BzaW9hYTFVNDJqbm41S1c1cW4?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "unknown-2026-12-05-002",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Reko Diq hostage crisis puts Pakistan’s mining security pledge on trial at Barrick’s gate",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://www.mining.com/reko-diq-hostage-crisis-puts-pakistans-mining-security-pledge-on-trial-at-barricks-gate/"
+    },
+    {
+      "rank": 3,
+      "event_id": "unknown-2026-12-05-003",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "World’s biggest mining companies lose $617 billion in three months as copper joins the rout",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://www.mining.com/worlds-biggest-mining-companies-lose-617-billion-in-three-months-as-copper-joins-the-rout/"
+    },
+    {
+      "rank": 4,
+      "event_id": "unknown-2026-12-05-004",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Attack on Barrick’s Pakistan site leaves at least 5 dead",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://www.northernminer.com/news/attack-on-barricks-pakistan-site-leaves-at-least-5-dead/1003898693/"
+    },
+    {
+      "rank": 5,
+      "event_id": "unknown-2026-12-05-005",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "When Congress comes calling for critical minerals companies - Mining.com",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "critical_mineral_policy",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZTJTM2tDRzBRMkh3NEVhNVlWTXM4aEFhYkloRVFmMjYyZUpWVFI1cGdIczdDRF9iOWNmQWJ5Ri1KakZvWlRjTmpUTEktcy1XTFVVVTRrV0x2SE9ULUFmd1lpaGE3T3FwY0otTUVIRjk0bFZhTGNNSm1vM2xkcFhkYThoUXQ1cGNOVDR3?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "industry_general": {
+      "today": 6,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "critical_mineral_policy": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 6,
+    "sentiment_distribution": {
+      "positive": 0,
+      "neutral": 6,
+      "negative": 0
+    },
+    "top_companies": [
+      {
+        "id": "lynas",
+        "count": 1
+      },
+      {
+        "id": "mp_materials",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 6
+      },
+      {
+        "id": "critical_mineral_policy",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 352,
+    "dup_title": 185,
+    "too_old": 111,
+    "gate1_blocked": 18,
+    "gate2_blocked": 12,
+    "passed": 26,
+    "pass_rate": "15.6%",
+    "gate2_block_rate": "7.2%",
+    "gate2_samples": [
+      "Ucore Rare Metals Inc. (U9UA.F) Seasonal returns chart - Yahoo Finance UK",
+      "Ucore Rare Metals Inc.: Small Cap Growth Stock on the TSX Venture Composite Watchlist — What Investo",
+      "Ucore Rare Metals Inc (U9UA.HA) options chain - Yahoo Finance UK",
+      "Ucore Rare Metals Inc (U9UA.HM) cash flow - Yahoo Finance UK",
+      "Ucore Rare Metals Inc (U9UA.HA) latest stock news and headlines - Yahoo Finance UK"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 6 則事件，焦點為萊納斯、MP Materials相關動態：「Lynas Rare Earths (ASX:LYC) Research Ties Mt Weld To Anci...」。主要關注主題為礦業產業通用、關鍵礦物政策，市場情緒中性。",
+    "signals": [
+      {
+        "text": "Lynas Rare Earths (ASX:LYC) Research Ties Mt Weld To Ancient Continental Brea...（礦業產業通用）",
+        "level": "green"
+      },
+      {
+        "text": "Reko Diq hostage crisis puts Pakistan’s mining security pledge on trial at Ba...（礦業產業通用）",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

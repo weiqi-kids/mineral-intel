@@ -1,0 +1,16 @@
+{
+  "total_raw": 352,
+  "dup_title": 185,
+  "no_date": 0,
+  "too_old": 111,
+  "gate1_fail": 18,
+  "gate2_fail": 12,
+  "passed": 26,
+  "gate2_samples": [
+    "Ucore Rare Metals Inc. (U9UA.F) Seasonal returns chart - Yahoo Finance UK",
+    "Ucore Rare Metals Inc.: Small Cap Growth Stock on the TSX Venture Composite Watchlist — What Investo",
+    "Ucore Rare Metals Inc (U9UA.HA) options chain - Yahoo Finance UK",
+    "Ucore Rare Metals Inc (U9UA.HM) cash flow - Yahoo Finance UK",
+    "Ucore Rare Metals Inc (U9UA.HA) latest stock news and headlines - Yahoo Finance UK"
+  ]
+}
