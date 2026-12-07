@@ -1,0 +1,16 @@
+{
+  "total_raw": 354,
+  "dup_title": 175,
+  "no_date": 0,
+  "too_old": 118,
+  "gate1_fail": 18,
+  "gate2_fail": 14,
+  "passed": 29,
+  "gate2_samples": [
+    "Ucore Rare Metals Inc. Company & People | UURAF - Barron's",
+    "Ucore Rare Metals Inc (U9UA.HA) latest stock news and headlines - Yahoo Finance Australia",
+    "Ucore Receives Initial Machine A Commissioning Feedstock at the Louisiana SMC - OTC Markets",
+    "Ucore Rare Metals Inc (U9UA.HA) latest stock news and headlines - Yahoo Finance UK",
+    "Ucore Rare Metals Inc (U9UA.HM) interactive stock chart - Yahoo Finance UK"
+  ]
+}
