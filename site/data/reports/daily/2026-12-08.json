@@ -1,0 +1,215 @@
+{
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08T19:56:34.569972Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "unknown-2026-12-08-018",
+      "importance_score": 0.65,
+      "importance_reasons": [
+        "情緒極端"
+      ],
+      "title": "London Symposium: Cameco puts value before volume",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "critical_mineral_policy",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": -0.75
+      },
+      "source_url": "https://www.northernminer.com/news/london-symposium-cameco-puts-value-before-volume/1003898770/"
+    },
+    {
+      "rank": 2,
+      "event_id": "unknown-2026-12-08-001",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Curtin University maps ancient clues to major rare earths deposits - Mining Magazine",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOSlczenJWQWFRd3FJczBWZ2JHcy1wb1hBR0hrSnE5MUdSTnVsVUlXcGVHMEVjV1hIZjR2VTRIZGstcWxVWWtobGtsNFlRSnh2REpMb1g4czNzU1hvU0hjWmJHaEFzUTZNdVJJeTlOVncyOEFsOWotaWJXQUFLTmNiSEVod2ctMnBBQ1dnNnEwMVBqTlpRR0o4dV9KWU1CVmRqeUJVYzRSdWgzZmhZQ1F2S2R4M3pZVl9GampMTXo1UnVKSHVWQnc?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "unknown-2026-12-08-002",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Northern Rare Earth Smart Factories Explained - Rare Earth Exchanges",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE96cWoyVVhFUnJHMlVQMnJMN1lOdVkyVkJlMzlud2tYcDBKcTJTSEpQTDJ6b3JwV1BITlVRQ2NYazROOEY5VU4tZHRwdElHYXNJeGlBTWlOTUNQdDNRZzlFc1FwbDktNWpoLUpuc1pvczRQT0s3T1IycmVUd0M?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "rainbow-2026-12-08-003",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Why is Rainbow Rare Earths stock sliding today? - Investing.com",
+      "companies": [
+        "rainbow"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOWWQteTJyV1hIWUNRY21KZ0ZKOTh0M2dET3o1ZlowNWROLTFlYTBNdjlDOTVIZ25SbDZCUU9KYTZSYUdvX21wdnVBSHhWM1c1bTJvcUE2UXBORmtYT3duWURNNmxhcGtUajVmUDg2N2tlb3VDdHRNaEthM1dILVZPWG1PN3laV1ItR2pJVm9Uck5tcG5uQ3NDX1JfOUZlT1FoME5FVlJjZ29GSVlj?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "rainbow-2026-12-08-004",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Rainbow Rare Earths sees significant milestone as it completes pre-feasibility report for rare eath project - Proactive financial news",
+      "companies": [
+        "rainbow"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPMUtMV2FzaktxVEhVcFJtdm1rRzY5TW9yZ2RYSS1OdEtFaHF3UEl1TEE3WjBKVkVfUUY2amZpS0xXSFEya29ReVJSM2pWNG5yZzBWTloyWmEydmJTUUlrTmJ2M1pGQWwwQWRJRmhZYUFNb01vTldXb2dET2JVYnF0UzFfZEt2M2pkTHFXUTRuUDEwTTRQTEZGNnhFZU4yVEZfZFhLNFlRdnlEQ0Zhb09QaWtkd3dmYUlGcTV2WDlHWlZRM1VEdWt3LTBudl9MRGxxd2E5UzhHQ0ZoWjBxR1JydE1aU2UwNUVFemhzUG5SYWpSWTFBNmY1WGx4XzJseUY0czAwVjgwRmEyUQ?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "industry_general": {
+      "today": 29,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": -0.04,
+      "sentiment_7d_avg": null
+    },
+    "critical_mineral_policy": {
+      "today": 4,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": -0.19,
+      "sentiment_7d_avg": null
+    },
+    "magnet_supply": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 30,
+    "sentiment_distribution": {
+      "positive": 1,
+      "neutral": 25,
+      "negative": 4
+    },
+    "top_companies": [
+      {
+        "id": "rainbow",
+        "count": 7
+      },
+      {
+        "id": "ucore",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 29
+      },
+      {
+        "id": "critical_mineral_policy",
+        "count": 4
+      },
+      {
+        "id": "magnet_supply",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 354,
+    "dup_title": 174,
+    "too_old": 111,
+    "gate1_blocked": 19,
+    "gate2_blocked": 16,
+    "passed": 34,
+    "pass_rate": "18.9%",
+    "gate2_block_rate": "8.9%",
+    "gate2_samples": [
+      "Ucore Rare Metals Inc. (UURAF) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "Ucore Rare Metals Pulls Back as Louisiana Build-Out Costs and Timing Draw Scrutiny - kalkine.ca",
+      "Ucore Rare Metals Inc. Company & People | UURAF - Barron's",
+      "Ucore Receives Initial Machine A Commissioning Feedstock at the Louisiana SMC - OTC Markets",
+      "Ucore Rare Metals Inc (U9UA.HA) latest stock news and headlines - Yahoo Finance Australia"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 30 則事件，焦點為Rainbow Rare Earths、Ucore Rare Metals相關動態：「London Symposium: Cameco puts value before volume」。整體情緒偏負面，需留意潛在風險。",
+    "signals": [
+      {
+        "text": "London Symposium: Cameco puts value before volume（關鍵礦物政策、礦業產業通用）",
+        "level": "green"
+      },
+      {
+        "text": "Curtin University maps ancient clues to major rare earths deposits - Mining M...（礦業產業通用）",
+        "level": "green"
+      },
+      {
+        "text": "磁鐵供應話題出現 1 則，需持續關注供應鏈壓力。",
+        "level": "yellow"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
