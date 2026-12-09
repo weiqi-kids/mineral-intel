@@ -1,0 +1,16 @@
+{
+  "total_raw": 354,
+  "dup_title": 157,
+  "no_date": 0,
+  "too_old": 110,
+  "gate1_fail": 25,
+  "gate2_fail": 13,
+  "passed": 49,
+  "gate2_samples": [
+    "Ucore Rare Metals Inc. (UURAF) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+    "Ucore Rare Metals Pulls Back as Louisiana Build-Out Costs and Timing Draw Scrutiny - kalkine.ca",
+    "Ucore Receives Initial Machine A Commissioning Feedstock at the Louisiana SMC - OTC Markets",
+    "Ucore Rare Metals Inc (U9UA.HA) latest stock news and headlines - Yahoo Finance Australia",
+    "U9UA.HM Interactive Stock Chart | Ucore Rare Metals Inc. R Stock - Yahoo Finance"
+  ]
+}

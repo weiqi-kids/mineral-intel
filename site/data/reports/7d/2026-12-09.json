@@ -1,0 +1,140 @@
+{
+  "date": "2026-12-09",
+  "date_range": {
+    "start": "2026-12-03",
+    "end": "2026-12-09"
+  },
+  "generated_at": "2026-12-09T22:58:54.038837Z",
+  "highlights": [
+    {
+      "rank": 1,
+      "type": "top_event",
+      "event_id": "unknown-2026-12-03-003",
+      "date": "2026-12-03",
+      "title": "Leading Edge Materials Sets 2027 Path to Updated PFS & Permit for Norra Kärr Rare Earths - Crux Investor",
+      "importance_score": 0.65
+    }
+  ],
+  "anomalies_7d": [],
+  "topic_7d_summary": {
+    "critical_mineral_policy": {
+      "this_week": 12,
+      "last_week": 6,
+      "week_over_week_change": "+100%",
+      "sentiment_this_week": -0.06
+    },
+    "industry_general": {
+      "this_week": 103,
+      "last_week": 63,
+      "week_over_week_change": "+63%",
+      "sentiment_this_week": 0.01
+    },
+    "magnet_supply": {
+      "this_week": 2,
+      "last_week": 2,
+      "week_over_week_change": "N/A",
+      "sentiment_this_week": 0.0
+    }
+  },
+  "company_7d_summary": {
+    "lynas": {
+      "event_count": 8,
+      "sentiment_avg": 0.06,
+      "rank": 2
+    },
+    "arafura": {
+      "event_count": 2,
+      "sentiment_avg": 0.0,
+      "rank": 4
+    },
+    "mp_materials": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 6
+    },
+    "vital": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 7
+    },
+    "rainbow": {
+      "event_count": 11,
+      "sentiment_avg": 0.0,
+      "rank": 1
+    },
+    "ucore": {
+      "event_count": 2,
+      "sentiment_avg": -0.09,
+      "rank": 5
+    },
+    "hastings": {
+      "event_count": 4,
+      "sentiment_avg": 0.0,
+      "rank": 3
+    }
+  },
+  "comparisons": {
+    "vs_last_week": {
+      "event_count": {
+        "this": 167,
+        "last": 166,
+        "change_pct": 0.6
+      }
+    }
+  },
+  "daily_breakdown": [
+    {
+      "date": "2026-12-03",
+      "event_count": 23,
+      "sentiment_avg": 0.07
+    },
+    {
+      "date": "2026-12-04",
+      "event_count": 29,
+      "sentiment_avg": 0.03
+    },
+    {
+      "date": "2026-12-05",
+      "event_count": 8,
+      "sentiment_avg": 0.0
+    },
+    {
+      "date": "2026-12-06",
+      "event_count": 5,
+      "sentiment_avg": 0.0
+    },
+    {
+      "date": "2026-12-07",
+      "event_count": 25,
+      "sentiment_avg": 0.04
+    },
+    {
+      "date": "2026-12-08",
+      "event_count": 42,
+      "sentiment_avg": -0.05
+    },
+    {
+      "date": "2026-12-09",
+      "event_count": 35,
+      "sentiment_avg": 0.03
+    }
+  ],
+  "llm_analysis": {
+    "summary": "本週（2026-12-03 ~ 2026-12-09）共 167 則事件，重點為「Leading Edge Materials Sets 2027 Path to Update...」。礦業產業通用、關鍵礦物政策、磁鐵供應為本週焦點話題。",
+    "watchlist": [
+      {
+        "company": "萊納斯",
+        "reason": "本週出現 8 則相關事件，為高關注企業，動態頻繁。"
+      },
+      {
+        "company": "Rainbow Rare Earths",
+        "reason": "本週出現 11 則相關事件，為高關注企業，動態頻繁。"
+      },
+      {
+        "company": "Hastings Technology Metals",
+        "reason": "本週出現 4 則相關事件，為高關注企業，動態頻繁。"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
