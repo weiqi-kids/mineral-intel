@@ -1,0 +1,16 @@
+{
+  "total_raw": 358,
+  "dup_title": 165,
+  "no_date": 0,
+  "too_old": 113,
+  "gate1_fail": 26,
+  "gate2_fail": 12,
+  "passed": 42,
+  "gate2_samples": [
+    "Vital Metals Ltd (VJF.HM) Seasonal returns chart - Yahoo Finance - Yahoo Finance Singapore",
+    "Vital Metals (ASX:VML) Shares Fall 9.6% Today: What's the Latest? - Kalkine",
+    "Ucore Rare Metals Pulls Back as Louisiana Build-Out Costs and Timing Draw Scrutiny - kalkine.ca",
+    "U9UA.HM Interactive Stock Chart | Ucore Rare Metals Inc. R Stock - Yahoo Finance",
+    "Neo Performance Materials Inc. (NEO.TO) Stock Price, News, Quote & History - Yahoo! Finance Canada"
+  ]
+}
