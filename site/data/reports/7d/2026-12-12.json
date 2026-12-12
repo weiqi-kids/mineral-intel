@@ -4,7 +4,7 @@
     "start": "2026-12-06",
     "end": "2026-12-12"
   },
-  "generated_at": "2026-12-12T01:00:49.722703Z",
+  "generated_at": "2026-12-12T23:33:02.554760Z",
   "highlights": [
     {
       "rank": 1,
@@ -18,9 +18,9 @@
   "anomalies_7d": [],
   "topic_7d_summary": {
     "industry_general": {
-      "this_week": 82,
+      "this_week": 84,
       "last_week": 57,
-      "week_over_week_change": "+44%",
+      "week_over_week_change": "+47%",
       "sentiment_this_week": -0.0
     },
     "critical_mineral_policy": {
@@ -71,9 +71,9 @@
   "comparisons": {
     "vs_last_week": {
       "event_count": {
-        "this": 178,
+        "this": 185,
         "last": 161,
-        "change_pct": 10.6
+        "change_pct": 14.9
       }
     }
   },
@@ -90,12 +90,12 @@
     },
     {
       "date": "2026-12-08",
-      "event_count": 43,
+      "event_count": 44,
       "sentiment_avg": -0.04
     },
     {
       "date": "2026-12-09",
-      "event_count": 40,
+      "event_count": 42,
       "sentiment_avg": 0.04
     },
     {
@@ -105,17 +105,17 @@
     },
     {
       "date": "2026-12-11",
-      "event_count": 25,
+      "event_count": 27,
       "sentiment_avg": 0.0
     },
     {
       "date": "2026-12-12",
-      "event_count": 0,
+      "event_count": 2,
       "sentiment_avg": 0.0
     }
   ],
   "llm_analysis": {
-    "summary": "本週（2026-12-06 ~ 2026-12-12）共 178 則事件，重點為「London Symposium: Cameco puts value before volume」。礦業產業通用、關鍵礦物政策、磁鐵供應為本週焦點話題。",
+    "summary": "本週（2026-12-06 ~ 2026-12-12）共 185 則事件，重點為「London Symposium: Cameco puts value before volume」。礦業產業通用、關鍵礦物政策、磁鐵供應為本週焦點話題。",
     "watchlist": [
       {
         "company": "萊納斯",
