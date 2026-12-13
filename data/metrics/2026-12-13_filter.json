@@ -1,0 +1,15 @@
+{
+  "total_raw": 356,
+  "dup_title": 203,
+  "no_date": 0,
+  "too_old": 114,
+  "gate1_fail": 27,
+  "gate2_fail": 4,
+  "passed": 8,
+  "gate2_samples": [
+    "Vital Metals (ASX:VML) Shares Fall 9.6% Today: What's the Latest? - Kalkine",
+    "Ucore Rare Metals Inc. (UURAF) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+    "Ucore Rare Metals Pulls Back as Louisiana Build-Out Costs and Timing Draw Scrutiny - kalkine.ca",
+    "U9UA.HM Interactive Stock Chart | Ucore Rare Metals Inc. R Stock - Yahoo Finance"
+  ]
+}

@@ -1,0 +1,148 @@
+{
+  "date": "2026-12-13",
+  "generated_at": "2026-12-13T23:22:31.431305Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "lynas-2026-12-13-001",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Lynas Rare Earths (ASX:LYC) Shares Look Cheap Even After A 116% Run - Simply Wall St",
+      "companies": [
+        "lynas"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNakVBQUMxNlRGNU92dzVGdUtNcnlVbGk0MWtCeG1oM2ZfcEVBSnpFdF9FM0V1MUhoWjg1VWZXT3NuXzN6M2Z2WTN3MHdmaTRHdjdBWUtwQ1dsYVh6LVM0bGgxaHhFU1JIalpqdE9SQjBqWXdQTlJ5NkZJLWxkOWJsYnpxV3pVeWdQaXRra3NSdXdJdmNvQUZ4Um1BWV9MeHhVUm5JV0E4OW5GZ0RjQ3RGZjBPT25pangxWW1RWEZTOWk3X0hORzFVM3BxSEVpN1FHY3hOdV9n0gHbAUFVX3lxTE5MY0NDYlptY0RaZFFmcjBwUUZQLXFBX2lnMVpWbVowN2FPR3hySklpN2JfQmVITDFaQnNMazJ5cEc0ZVFEODVCVHd2VzkyQXAyRG5LTlVYSHdZd21BX1p6aW1qUndYOUJoel9OeEtHcjRMZWJmcW1sNG1lOEdhSVZRWXR3OGU1RWpuTjEwZ0F1Tzg3YmpqdE1HUTBuU0V4OXhESzFuSE1LVkZEOXNxRTFOTlFJWmVNWDNjekg4Q1g5d0M3VWVjQ2h6WTlCOUdDLVZNTjAyYXZGUF9kRQ?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "unknown-2026-12-13-002",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "South Dakota Mines advances $3.1 million critical minerals research project - KOTA Territory News",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "critical_mineral_policy",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcTJXRzZQekRmejI5WHFRT0hkWnBwSWVrRWM2cWNtVTFaU1ptODY3bFlzaGZJZHdoZWt4VjBraWtNemh3eG1pa0s3QVdnTURtS182MEtYbGJMV3VzeVVmdFRsV24yZWluS3dVVzV0SFpSNzg5dnJRVTFEaHFYczRfZkotdHpRRDk5WlRqY0EycExhclhGQ1haUzJuWXFla0l1cS10TmNPMlNZQlBw0gHAAUFVX3lxTE44SVpyYURyTzA4aWthTm5DYS1ES3FjUkd4OGg5OTJVVHdqMzdxVThhN29YNmQ1NHQxTGZqR2s3X0VkYV9JMm9VSUlic1dXWVNodkFfVXQ2Mm8xYXhVU3hGZFNwd3hXNEJPaHJxNEI2YjRzRkdNSkJLN3hhcGJ2VXBnVFlJQ3k1LXFPai1nS3p6bGNWTkItWVdZMTVYcmV5RGxvd2ZkWGpKbDZqM3FMUjRjV1VrVDViM0xGS1ZlNXQteA?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "unknown-2026-12-13-003",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Rare Earth Shortages Raise the Stakes for Trump’s Meeting With Xi - The New York Times",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1aRlU2aGRUeng5b1d5VzhKd2d1WlRQdDh4VGMtd1VZdVJwdFoydWNOR0FDc2RkN1VORGVnLUVqRkkwNmhxbkUwYlBPT0dOZXBfem90OUZhZjluMzh2M1NFTng2YXczVGpGZ3JxZFJRVXhXWlBCMF93NQ?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "industry_general": {
+      "today": 3,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "critical_mineral_policy": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 3,
+    "sentiment_distribution": {
+      "positive": 0,
+      "neutral": 3,
+      "negative": 0
+    },
+    "top_companies": [
+      {
+        "id": "lynas",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 3
+      },
+      {
+        "id": "critical_mineral_policy",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 356,
+    "dup_title": 203,
+    "too_old": 114,
+    "gate1_blocked": 27,
+    "gate2_blocked": 4,
+    "passed": 8,
+    "pass_rate": "5.2%",
+    "gate2_block_rate": "2.6%",
+    "gate2_samples": [
+      "Vital Metals (ASX:VML) Shares Fall 9.6% Today: What's the Latest? - Kalkine",
+      "Ucore Rare Metals Inc. (UURAF) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "Ucore Rare Metals Pulls Back as Louisiana Build-Out Costs and Timing Draw Scrutiny - kalkine.ca",
+      "U9UA.HM Interactive Stock Chart | Ucore Rare Metals Inc. R Stock - Yahoo Finance"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 3 則事件，焦點為萊納斯相關動態：「Lynas Rare Earths (ASX:LYC) Shares Look Cheap Even After ...」。主要關注主題為礦業產業通用、關鍵礦物政策，市場情緒中性。",
+    "signals": [
+      {
+        "text": "Lynas Rare Earths (ASX:LYC) Shares Look Cheap Even After A 116% Run - Simply ...（礦業產業通用）",
+        "level": "green"
+      },
+      {
+        "text": "South Dakota Mines advances $3.1 million critical minerals research project -...（關鍵礦物政策、礦業產業通用）",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

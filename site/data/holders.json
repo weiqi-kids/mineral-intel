@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T23:33:02.021235+00:00",
+  "updated_at": "2026-12-13T23:22:30.790989+00:00",
   "companies": {
     "mp_materials": {
       "name": "MP Materials",
@@ -77,7 +77,7 @@
           "holder": "Legato Capital Management LLC",
           "shares": 21766,
           "pct_held": 0.01,
-          "value": 123630
+          "value": 124501
         }
       ]
     },
