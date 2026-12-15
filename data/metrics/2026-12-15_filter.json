@@ -1,0 +1,16 @@
+{
+  "total_raw": 354,
+  "dup_title": 171,
+  "no_date": 0,
+  "too_old": 103,
+  "gate1_fail": 27,
+  "gate2_fail": 5,
+  "passed": 48,
+  "gate2_samples": [
+    "VITAL METALS LTD NEW (VTMXD) Stock Price and Data - Business Insider",
+    "Vital Metals (ASX:VML) Shares Fall 9.6% Today: What's the Latest? - Kalkine",
+    "Ucore Rare Metals Inc. (UCU.V) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+    "Ucore Rare Metals Inc. (U9UA.F) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+    "Ucore Rare Metals Pulls Back as Louisiana Build-Out Costs and Timing Draw Scrutiny - kalkine.ca"
+  ]
+}

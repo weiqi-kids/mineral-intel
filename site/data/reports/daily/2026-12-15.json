@@ -1,0 +1,136 @@
+{
+  "date": "2026-12-15",
+  "generated_at": "2026-12-15T04:17:59.376460Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "lynas-2026-12-15-001",
+      "importance_score": 0.65,
+      "importance_reasons": [
+        "情緒極端"
+      ],
+      "title": "Record NdPr Output and Higher Prices Put Lynas Rare Earths (ASX:LYC) in Focus - Kalkine",
+      "companies": [
+        "lynas"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 1.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSWZGWEF5UzZRZjRJVjVkdkVadjBOMk9mbTMwVXh1S0phZXN0WXNXN2g0Z2NaTC10Y0lOUVd1QzlaTDZ2dWlEdDNFNjRyNW9SV1RZWnV6U1ZRdEs5OVpwX2t5Vk1lWlNfakUwSldybzJGX1FDdnl1UTM4Y29hdTVDU3Zyenp0M1hqR1gwSWJ6czZ4SXpCdkFoREY5Zk1NS09BZnRobFRXV0dhOHZuREE?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "unknown-2026-12-15-002",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "OceanaGold taps mine water for rare earths in South Carolina, US - Mining.com.au",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5iYU0wTWV4N3lmc2h5eDdGOFB5TktPdkdQcHo4Tmh4VnBLUHJiRnVrZ3NnTkJBdjlSQnk2OXdobWFtY0k1OHZDY3ZlS2I2dVI0VTB4a0hYaG52bDJ0QndLSklCdTdzbDVqYllmQVdUM3BhTjlGMF9fQ0lHQ3kxU28?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "unknown-2026-12-15-003",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "US battery import probe could extend to minerals - Mining.com",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE02SnpPMThfYzNyVWN0emtZQVBiZllSeVBnejNFTzBoWlBmM2VEMUpfX292NnRJX2pTOTVrZEZPXzVFenV5TUFkV3BIVHVZU0R3aDlOY1dTRXBlU3o3Q2gzbDlSVVJPVHY1MEpRcWVMRVYyblpkOGZiajlPS1Q?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "industry_general": {
+      "today": 3,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.33,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 3,
+    "sentiment_distribution": {
+      "positive": 1,
+      "neutral": 2,
+      "negative": 0
+    },
+    "top_companies": [
+      {
+        "id": "lynas",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 3
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 354,
+    "dup_title": 171,
+    "too_old": 103,
+    "gate1_blocked": 27,
+    "gate2_blocked": 5,
+    "passed": 48,
+    "pass_rate": "26.2%",
+    "gate2_block_rate": "2.7%",
+    "gate2_samples": [
+      "VITAL METALS LTD NEW (VTMXD) Stock Price and Data - Business Insider",
+      "Vital Metals (ASX:VML) Shares Fall 9.6% Today: What's the Latest? - Kalkine",
+      "Ucore Rare Metals Inc. (UCU.V) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "Ucore Rare Metals Inc. (U9UA.F) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "Ucore Rare Metals Pulls Back as Louisiana Build-Out Costs and Timing Draw Scrutiny - kalkine.ca"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 3 則事件，焦點為萊納斯相關動態：「Record NdPr Output and Higher Prices Put Lynas Rare Earth...」。整體情緒偏正面，市場信心回溫。",
+    "signals": [
+      {
+        "text": "Record NdPr Output and Higher Prices Put Lynas Rare Earths (ASX:LYC) in Focus...（礦業產業通用）",
+        "level": "green"
+      },
+      {
+        "text": "OceanaGold taps mine water for rare earths in South Carolina, US - Mining.com.au（礦業產業通用）",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
