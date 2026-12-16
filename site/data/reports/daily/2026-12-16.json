@@ -1,0 +1,126 @@
+{
+  "date": "2026-12-16",
+  "generated_at": "2026-12-16T03:22:11.905688Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "unknown-2026-12-16-001",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Australian rare earths project gains EU backing for advanced manufacturing supply chains - Australian Manufacturing",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPZ0p6eTBUdVpEUFE4R3p2YWttMUYyc05Ld1BvZENMNzhHMXY2X0dfWU9YSjZTaGY0RmZfWGQzWTJ2NENjSFdYVjZXXzUyN3E1VmNGZS1OX2VRNU5NOFNBNENfVXRrN1JJZHhWQ2F6TXFuR2VmaUhrVVV4Sk10MHNQSXJRRm1tcXdRa0p0VkFlUXl5Vm1qbXlIaF8waTFkSzEyQ05PLUw0ZFh1b0FvdDlnV21haGFvRElnT0tVVmp2NnhtbXotTXlnblUyR0Q?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "unknown-2026-12-16-002",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Malawi looks to rare earths exports to help ease dollar crunch - Mining.com",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOQWhmWjJrZXZlV1JrbXF1THNjVHVINnRscnZmNkUyWGlSTkZsYlJjcHlCOFJVREl5QTMzaUlHUndTRUVPOU9zampnMkQxR0VHcHk4Tlgzc3VMOVh0RFpOOFJVX1FRSy1wVzRESUFIOTdkdkVwenk0Q0NENVIzNFJ4RHNuZGc0Q2FIVDB5dzZacjBsSVFU?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "unknown-2026-12-16-003",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Malawi opens Kangankunde rare earths mine as first exports near - DNE Africa",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5uT3pWZThZQzF2ME5GUFNhWmgwZDBraVVnZndnRkc3a0lCR2V3Smo4V2lSU2VUSF90LW9MUmFYUDJYWVJnMEtTMmxTUnZTcnFQZVA4NUhpZ25JbExKdEtTaGtockNZZS1kYmx3X2puNXdPRTQ?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "industry_general": {
+      "today": 3,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 3,
+    "sentiment_distribution": {
+      "positive": 0,
+      "neutral": 3,
+      "negative": 0
+    },
+    "top_companies": [],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 3
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 352,
+    "dup_title": 182,
+    "too_old": 104,
+    "gate1_blocked": 26,
+    "gate2_blocked": 4,
+    "passed": 36,
+    "pass_rate": "21.2%",
+    "gate2_block_rate": "2.4%",
+    "gate2_samples": [
+      "Vital Metals (ASX:VML) Shares Fall 9.6% Today: What's the Latest? - Kalkine",
+      "Ucore Rare Metals Inc. (U9UA.F) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "Ucore Rare Metals Inc (U9UA.HA) recent insider transactions - Yahoo Finance UK",
+      "Neo Performance Materials Inc. (NEO.TO) Stock Price, News, Quote & History - Yahoo! Finance Canada"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 3 則事件，焦點為礦業產業通用相關動態：「Australian rare earths project gains EU backing for advan...」。主要關注主題為礦業產業通用，市場情緒中性。",
+    "signals": [
+      {
+        "text": "Australian rare earths project gains EU backing for advanced manufacturing su...（礦業產業通用）",
+        "level": "green"
+      },
+      {
+        "text": "Malawi looks to rare earths exports to help ease dollar crunch - Mining.com（礦業產業通用）",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
