@@ -4,7 +4,7 @@
     "start": "2026-12-10",
     "end": "2026-12-16"
   },
-  "generated_at": "2026-12-16T03:22:12.027731Z",
+  "generated_at": "2026-12-16T18:33:49.672157Z",
   "highlights": [
     {
       "rank": 1,
@@ -18,16 +18,22 @@
   "anomalies_7d": [],
   "topic_7d_summary": {
     "industry_general": {
-      "this_week": 12,
+      "this_week": 34,
       "last_week": 103,
-      "week_over_week_change": "-88%",
-      "sentiment_this_week": 0.08
+      "week_over_week_change": "-67%",
+      "sentiment_this_week": 0.03
     },
     "critical_mineral_policy": {
-      "this_week": 1,
+      "this_week": 3,
       "last_week": 12,
-      "week_over_week_change": "-92%",
+      "week_over_week_change": "-75%",
       "sentiment_this_week": 0.0
+    },
+    "china_export_control": {
+      "this_week": 3,
+      "last_week": 0,
+      "week_over_week_change": "N/A",
+      "sentiment_this_week": -0.17
     }
   },
   "company_7d_summary": {
@@ -35,14 +41,29 @@
       "event_count": 2,
       "sentiment_avg": 0.5,
       "rank": 1
+    },
+    "mp_materials": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 2
+    },
+    "arafura": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 3
+    },
+    "ucore": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 4
     }
   },
   "comparisons": {
     "vs_last_week": {
       "event_count": {
-        "this": 160,
+        "this": 186,
         "last": 177,
-        "change_pct": -9.6
+        "change_pct": 5.1
       }
     }
   },
@@ -74,21 +95,25 @@
     },
     {
       "date": "2026-12-15",
-      "event_count": 30,
-      "sentiment_avg": 0.07
+      "event_count": 33,
+      "sentiment_avg": 0.06
     },
     {
       "date": "2026-12-16",
-      "event_count": 3,
+      "event_count": 26,
       "sentiment_avg": 0.0
     }
   ],
   "llm_analysis": {
-    "summary": "本週（2026-12-10 ~ 2026-12-16）共 160 則事件，重點為「How Are Lynas Rare Earths (ASX:LYC), Iluka Reso...」。萊納斯表現正面，整體氣氛穩健。",
+    "summary": "本週（2026-12-10 ~ 2026-12-16）共 186 則事件，重點為「How Are Lynas Rare Earths (ASX:LYC), Iluka Reso...」。萊納斯表現正面，整體氣氛穩健。",
     "watchlist": [
       {
         "company": "萊納斯",
         "reason": "本週有 2 則相關事件，建議持續追蹤動態。"
+      },
+      {
+        "company": "MP Materials",
+        "reason": "本週有 1 則相關事件，建議持續追蹤動態。"
       }
     ]
   },

@@ -1,10 +1,31 @@
 {
   "date": "2026-12-16",
-  "total_events": 3,
-  "by_company": {},
+  "total_events": 26,
+  "by_company": {
+    "mp_materials": {
+      "count": 1,
+      "sentiment_avg": 0.0
+    },
+    "arafura": {
+      "count": 1,
+      "sentiment_avg": 0.0
+    },
+    "ucore": {
+      "count": 1,
+      "sentiment_avg": 0.0
+    }
+  },
   "by_topic": {
     "industry_general": {
+      "count": 25,
+      "sentiment_avg": 0.0
+    },
+    "china_export_control": {
       "count": 3,
+      "sentiment_avg": -0.17
+    },
+    "critical_mineral_policy": {
+      "count": 2,
       "sentiment_avg": 0.0
     }
   },

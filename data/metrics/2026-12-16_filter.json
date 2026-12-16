@@ -1,15 +1,16 @@
 {
-  "total_raw": 352,
-  "dup_title": 182,
+  "total_raw": 703,
+  "dup_title": 376,
   "no_date": 0,
-  "too_old": 104,
-  "gate1_fail": 26,
-  "gate2_fail": 4,
-  "passed": 36,
+  "too_old": 205,
+  "gate1_fail": 51,
+  "gate2_fail": 9,
+  "passed": 62,
   "gate2_samples": [
     "Vital Metals (ASX:VML) Shares Fall 9.6% Today: What's the Latest? - Kalkine",
     "Ucore Rare Metals Inc. (U9UA.F) Stock Price, News, Quote & History - Yahoo! Finance Canada",
     "Ucore Rare Metals Inc (U9UA.HA) recent insider transactions - Yahoo Finance UK",
-    "Neo Performance Materials Inc. (NEO.TO) Stock Price, News, Quote & History - Yahoo! Finance Canada"
+    "Neo Performance Materials Inc. (NEO.TO) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+    "Vital Metals (ASX:VML) Shares Fall 9.6% Today: What's the Latest? - Kalkine"
   ]
 }

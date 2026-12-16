@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "generated_at": "2026-12-16T03:22:11.905688Z",
+  "generated_at": "2026-12-16T18:33:49.557260Z",
   "top_events": [
     {
       "rank": 1,
@@ -61,12 +61,74 @@
         "score": 0.0
       },
       "source_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5uT3pWZThZQzF2ME5GUFNhWmgwZDBraVVnZndnRkc3a0lCR2V3Smo4V2lSU2VUSF90LW9MUmFYUDJYWVJnMEtTMmxTUnZTcnFQZVA4NUhpZ25JbExKdEtTaGtockNZZS1kYmx3X2puNXdPRTQ?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "unknown-2026-12-16-004",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Rare Earth Stocks Investors Are Watching as US China Trade Tensions Hit Supply Chains - Yahoo Finance",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNREZWUS1hNi1SLWVBb0tTNVpxWWtBT1dVczdCSUZoNER0N3Z4N0NoMXlBMk4xVFlTV01uTll6Q0w3UTQ0Z1VBZ21qY2RBNnhRN3QyZzgzWkNYTmV5bjljVGV6cGhZek5kdUxaSUNralR0cFFjczI2VUZnTFZ1MGJEMnpJeUwxVElHOHlWanlKUmJITzZiblMyUGNaUC00bDZ2THY4QllwRHJQQQ?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "mp_materials-2026-12-16-005",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "MP Materials (MP) Faces Fresh Scrutiny After China Researchers Claim 90% Rare Earth Share - Simply Wall St",
+      "companies": [
+        "mp_materials"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNODNwWHNRQXR5R0RQV1gyV2Q4d1VOR2ZpT1Z5Wml0VEZ2clp2aUNUZEpDQ0x3anhVclpYNlVpWG00Mi1TUG9DQV9FNlktX1JNVlhENURHRnVCcU55ZFdhSTFTVERqZk4zdzBOQjREMmRzblk4Y2Z5enpNcVlJU3ZfMXBTeGZ1cHhLa2xnbnFadVhVOFdRUGdNNEhVSmxmM1ZGUkljMnloM0ZQM3JuUTgwX01ZVHR0Z3p2Ujg2SlZfaXFWemRsLVBR0gHMAUFVX3lxTFBEOTdYbzE5QWlabnNrSVdxM0t3NzR1bTFmdVRFdXBEYlFSMVJOa3M0Z3RzQjQ3WG1nWEsxSXdHZXh5dnVKTU8ybkdmZUVHWFFTVFJnTUM2UHh3Y09IaDF4VUxHLXgxZzdFSmczakE5SXV1X0RXMmliY05EdlJMTzFseVRnM202Wk9Ia0dLUEZMRy1zNEZ6d2x5UHlNVWVhMnpOTjVRdEoyVVF0LWlGNTNKOXZfalZLZnM4VkhqUUhiZ2Fkd2RpeFJpVVZPRQ?oc=5"
     }
   ],
   "anomalies": [],
   "topic_trends": {
     "industry_general": {
+      "today": 25,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "china_export_control": {
       "today": 3,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": -0.17,
+      "sentiment_7d_avg": null
+    },
+    "critical_mineral_policy": {
+      "today": 2,
       "7d_avg": 0,
       "30d_avg": 0,
       "yoy_same_week": null,
@@ -78,39 +140,61 @@
   },
   "supply_chain_activity": [],
   "stats": {
-    "total_events": 3,
+    "total_events": 26,
     "sentiment_distribution": {
-      "positive": 0,
-      "neutral": 3,
-      "negative": 0
+      "positive": 1,
+      "neutral": 24,
+      "negative": 1
     },
-    "top_companies": [],
+    "top_companies": [
+      {
+        "id": "mp_materials",
+        "count": 1
+      },
+      {
+        "id": "arafura",
+        "count": 1
+      },
+      {
+        "id": "ucore",
+        "count": 1
+      }
+    ],
     "top_topics": [
       {
         "id": "industry_general",
+        "count": 25
+      },
+      {
+        "id": "china_export_control",
         "count": 3
+      },
+      {
+        "id": "critical_mineral_policy",
+        "count": 2
       }
     ]
   },
   "filter_audit": {
-    "total_raw": 352,
-    "dup_title": 182,
-    "too_old": 104,
-    "gate1_blocked": 26,
-    "gate2_blocked": 4,
-    "passed": 36,
-    "pass_rate": "21.2%",
-    "gate2_block_rate": "2.4%",
+    "total_raw": 703,
+    "dup_title": 376,
+    "too_old": 205,
+    "gate1_blocked": 51,
+    "gate2_blocked": 9,
+    "passed": 62,
+    "pass_rate": "19.0%",
+    "gate2_block_rate": "2.8%",
     "gate2_samples": [
       "Vital Metals (ASX:VML) Shares Fall 9.6% Today: What's the Latest? - Kalkine",
       "Ucore Rare Metals Inc. (U9UA.F) Stock Price, News, Quote & History - Yahoo! Finance Canada",
       "Ucore Rare Metals Inc (U9UA.HA) recent insider transactions - Yahoo Finance UK",
-      "Neo Performance Materials Inc. (NEO.TO) Stock Price, News, Quote & History - Yahoo! Finance Canada"
+      "Neo Performance Materials Inc. (NEO.TO) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "Vital Metals (ASX:VML) Shares Fall 9.6% Today: What's the Latest? - Kalkine"
     ],
     "alert": false
   },
   "llm_analysis": {
-    "summary": "今日共 3 則事件，焦點為礦業產業通用相關動態：「Australian rare earths project gains EU backing for advan...」。主要關注主題為礦業產業通用，市場情緒中性。",
+    "summary": "今日共 26 則事件，焦點為MP Materials、Arafura Rare Earths、Ucore Rare Metals相關動態：「Australian rare earths project gains EU backing for advan...」。主要關注主題為礦業產業通用、中國出口管制、關鍵礦物政策，市場情緒中性。",
     "signals": [
       {
         "text": "Australian rare earths project gains EU backing for advanced manufacturing su...（礦業產業通用）",
