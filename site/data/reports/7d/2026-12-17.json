@@ -1,0 +1,117 @@
+{
+  "date": "2026-12-17",
+  "date_range": {
+    "start": "2026-12-11",
+    "end": "2026-12-17"
+  },
+  "generated_at": "2026-12-17T14:47:11.231877Z",
+  "highlights": [
+    {
+      "rank": 1,
+      "type": "top_event",
+      "event_id": "hastings-2026-12-14-004",
+      "date": "2026-12-14",
+      "title": "How Are Lynas Rare Earths (ASX:LYC), Iluka Resources (ASX:ILU) and Hastings Technology Metals (ASX:HAS) Expanding the Rare Earths Supply Chain? - Kalkine",
+      "importance_score": 0.7
+    }
+  ],
+  "anomalies_7d": [],
+  "topic_7d_summary": {
+    "industry_general": {
+      "this_week": 38,
+      "last_week": 100,
+      "week_over_week_change": "-62%",
+      "sentiment_this_week": 0.03
+    },
+    "critical_mineral_policy": {
+      "this_week": 4,
+      "last_week": 11,
+      "week_over_week_change": "-64%",
+      "sentiment_this_week": 0.0
+    },
+    "china_export_control": {
+      "this_week": 3,
+      "last_week": 0,
+      "week_over_week_change": "N/A",
+      "sentiment_this_week": -0.17
+    }
+  },
+  "company_7d_summary": {
+    "lynas": {
+      "event_count": 4,
+      "sentiment_avg": 0.25,
+      "rank": 1
+    },
+    "mp_materials": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 3
+    },
+    "arafura": {
+      "event_count": 2,
+      "sentiment_avg": 0.0,
+      "rank": 2
+    },
+    "ucore": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 4
+    }
+  },
+  "comparisons": {
+    "vs_last_week": {
+      "event_count": {
+        "this": 155,
+        "last": 196,
+        "change_pct": -20.9
+      }
+    }
+  },
+  "daily_breakdown": [
+    {
+      "date": "2026-12-11",
+      "event_count": 31,
+      "sentiment_avg": 0.0
+    },
+    {
+      "date": "2026-12-12",
+      "event_count": 3,
+      "sentiment_avg": 0.0
+    },
+    {
+      "date": "2026-12-13",
+      "event_count": 4,
+      "sentiment_avg": 0.0
+    },
+    {
+      "date": "2026-12-14",
+      "event_count": 48,
+      "sentiment_avg": 0.01
+    },
+    {
+      "date": "2026-12-15",
+      "event_count": 33,
+      "sentiment_avg": 0.06
+    },
+    {
+      "date": "2026-12-16",
+      "event_count": 32,
+      "sentiment_avg": 0.0
+    },
+    {
+      "date": "2026-12-17",
+      "event_count": 4,
+      "sentiment_avg": 0.0
+    }
+  ],
+  "llm_analysis": {
+    "summary": "本週（2026-12-11 ~ 2026-12-17）共 155 則事件，重點為「How Are Lynas Rare Earths (ASX:LYC), Iluka Reso...」。萊納斯表現正面，整體氣氛穩健。",
+    "watchlist": [
+      {
+        "company": "萊納斯",
+        "reason": "本週出現 4 則相關事件，為高關注企業，動態頻繁。"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

@@ -1,0 +1,14 @@
+{
+  "total_raw": 314,
+  "dup_title": 181,
+  "no_date": 0,
+  "too_old": 102,
+  "gate1_fail": 17,
+  "gate2_fail": 3,
+  "passed": 11,
+  "gate2_samples": [
+    "VITAL METALS LTD NEW (VTMXD) Stock Price and Data - Business Insider",
+    "Vital Metals (ASX:VML) Shares Fall 9.6% Today: What's the Latest? - Kalkine",
+    "Ucore Rare Metals Inc (U9UA.HA) recent insider transactions - Yahoo Finance UK"
+  ]
+}
