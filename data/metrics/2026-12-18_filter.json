@@ -1,0 +1,16 @@
+{
+  "total_raw": 353,
+  "dup_title": 189,
+  "no_date": 0,
+  "too_old": 106,
+  "gate1_fail": 24,
+  "gate2_fail": 5,
+  "passed": 29,
+  "gate2_samples": [
+    "VITAL METALS LTD NEW (VTMXD) Stock Price and Data - Business Insider",
+    "Ucore Rare Metals Inc (U9UA.HA) recent insider transactions - Yahoo Finance UK",
+    "Neo Performance Materials Inc. (NEO.TO) stock price, news, quote and history - Yahoo Finance UK",
+    "Neo Performance Materials (TSX:NEO) - Stock Analysis - Simply Wall St",
+    "Neo Performance Materials Inc. (NOPMF) Stock Price, News, Quote & History - Yahoo! Finance Canada"
+  ]
+}
