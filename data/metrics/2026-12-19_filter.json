@@ -1,0 +1,16 @@
+{
+  "total_raw": 351,
+  "dup_title": 195,
+  "no_date": 0,
+  "too_old": 112,
+  "gate1_fail": 23,
+  "gate2_fail": 5,
+  "passed": 16,
+  "gate2_samples": [
+    "VITAL METALS LTD NEW (VTMXD) Stock Price and Data - Business Insider",
+    "Neo Performance Materials Inc. (NEO.TO) stock price, news, quote and history - Yahoo Finance Singapo",
+    "Neo Performance Materials (TSX:NEO) - Stock Analysis - Simply Wall St",
+    "Neo Performance Materials Inc. (NOPMF) stock price, news, quote and history - Yahoo Finance Australi",
+    "Is Neo Performance Materials Inc. Approaching Its Next Big Catalyst? Investors Track TSX:NEO - kalki"
+  ]
+}
