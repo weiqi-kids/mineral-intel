@@ -1,0 +1,16 @@
+{
+  "total_raw": 351,
+  "dup_title": 204,
+  "no_date": 0,
+  "too_old": 112,
+  "gate1_fail": 22,
+  "gate2_fail": 6,
+  "passed": 7,
+  "gate2_samples": [
+    "Vital Metals Limited (VJF.HM) Seasonal returns chart - Yahoo Finance UK",
+    "Neo Performance Materials Inc. (NEO.TO) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+    "Neo Performance Materials Inc. (NEO.TO) stock price, news, quote and history - Yahoo Finance Singapo",
+    "Neo Performance Materials (TSX:NEO) - Stock Analysis - Simply Wall St",
+    "Is Neo Performance Materials Inc. Approaching Its Next Big Catalyst? Investors Track TSX:NEO - kalki"
+  ]
+}

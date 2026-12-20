@@ -1,0 +1,149 @@
+{
+  "date": "2026-12-20",
+  "generated_at": "2026-12-20T13:58:33.355538Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "rainbow-2026-12-20-001",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Rainbow Rare Earths Limited (RBWL.XC) Seasonal returns chart - Yahoo Finance UK",
+      "companies": [
+        "rainbow"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0zd0hKSF83MGpjcU9mRldkbWdXQml5cmVVYkxGREJ3Vkp4bEw3SzVqR1hEak02bjMxWENQei1zbl9JellhalMxU2FpVnFMYkpkNUJwVnFMenBBMFByb2JGdDIzaGE3dw?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "unknown-2026-12-20-002",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Deepwater tech may find use beyond rare-earth mining off remote Japan isle - Japan Wire by Kyodo News",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE01ajBwYmQ5WkJsanJOQ3ZsOWg5YTZzVF92dldEWE1qSXBYZmpwRXNodUliVFBZR0thcVBTbEtfSURDYndlQnV3a1QzZ3Iwd1pCYWR1cWg3a09LZw?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "unknown-2026-12-20-003",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Securing the Critical Mineral Supply Chain - U.S. Naval Institute",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "critical_mineral_policy",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQeEwwMjhRMWU1Z0h1ZFUzMXJ3Tnd5WDNGdHNpQTVYSmxqeHJHUU1fWDE3RHh1UHNmano3Q0pMam91TllXRUc2MDNvNXc1NkxZTGliQmt2VDJOOGlmYTBSWFBQdEhzemlabVc1ellUaFFiZ3Z3NmFkT0ktaUJIYkJ1eEhCazlhbm1WWHZQMlFjeDZUMVo3S3Rjd0pERjJQaVo2?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "industry_general": {
+      "today": 3,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "critical_mineral_policy": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 3,
+    "sentiment_distribution": {
+      "positive": 0,
+      "neutral": 3,
+      "negative": 0
+    },
+    "top_companies": [
+      {
+        "id": "rainbow",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 3
+      },
+      {
+        "id": "critical_mineral_policy",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 351,
+    "dup_title": 204,
+    "too_old": 112,
+    "gate1_blocked": 22,
+    "gate2_blocked": 6,
+    "passed": 7,
+    "pass_rate": "4.8%",
+    "gate2_block_rate": "4.1%",
+    "gate2_samples": [
+      "Vital Metals Limited (VJF.HM) Seasonal returns chart - Yahoo Finance UK",
+      "Neo Performance Materials Inc. (NEO.TO) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "Neo Performance Materials Inc. (NEO.TO) stock price, news, quote and history - Yahoo Finance Singapo",
+      "Neo Performance Materials (TSX:NEO) - Stock Analysis - Simply Wall St",
+      "Is Neo Performance Materials Inc. Approaching Its Next Big Catalyst? Investors Track TSX:NEO - kalki"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 3 則事件，焦點為Rainbow Rare Earths相關動態：「Rainbow Rare Earths Limited (RBWL.XC) Seasonal returns ch...」。主要關注主題為礦業產業通用、關鍵礦物政策，市場情緒中性。",
+    "signals": [
+      {
+        "text": "Rainbow Rare Earths Limited (RBWL.XC) Seasonal returns chart - Yahoo Finance UK（礦業產業通用）",
+        "level": "green"
+      },
+      {
+        "text": "Deepwater tech may find use beyond rare-earth mining off remote Japan isle - ...（礦業產業通用）",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
