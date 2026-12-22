@@ -1,0 +1,16 @@
+{
+  "total_raw": 258,
+  "dup_title": 128,
+  "no_date": 0,
+  "too_old": 63,
+  "gate1_fail": 32,
+  "gate2_fail": 6,
+  "passed": 29,
+  "gate2_samples": [
+    "Vital Metals Limited (VJF.HM) Seasonal returns chart - Yahoo Finance UK",
+    "Neo Performance Materials Inc. (NEO.TO) stock price, news, quote and history - Yahoo Finance Singapo",
+    "Neo Performance Materials, Inc. Market Cap – TSX:NEO - TradingView",
+    "Neo Performance Materials Inc. (NOPMF) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+    "Neo Performance Materials Inc. (NOPMF) stock price, news, quote and history - Yahoo Finance Australi"
+  ]
+}
