@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-23",
+  "total_events": 33,
+  "by_company": {
+    "lynas": {
+      "count": 7,
+      "sentiment_avg": 0.0
+    },
+    "rainbow": {
+      "count": 1,
+      "sentiment_avg": 0.0
+    },
+    "ucore": {
+      "count": 1,
+      "sentiment_avg": 0.0
+    },
+    "neo": {
+      "count": 1,
+      "sentiment_avg": 0.0
+    }
+  },
+  "by_topic": {
+    "industry_general": {
+      "count": 32,
+      "sentiment_avg": 0.04
+    },
+    "china_export_control": {
+      "count": 9,
+      "sentiment_avg": 0.17
+    },
+    "critical_mineral_policy": {
+      "count": 5,
+      "sentiment_avg": 0.1
+    }
+  },
+  "baselines_used": {
+    "companies": {},
+    "topics": {}
+  },
+  "supply_chain_activity": []
+}

@@ -1,0 +1,16 @@
+{
+  "total_raw": 332,
+  "dup_title": 161,
+  "no_date": 0,
+  "too_old": 85,
+  "gate1_fail": 26,
+  "gate2_fail": 9,
+  "passed": 51,
+  "gate2_samples": [
+    "Vital Metals Ltd Market Cap – ASX:VML - TradingView",
+    "What Comes Next for Vital Metals (ASX:VML) After Shares fell 9% on Wednesday? - Kalkine",
+    "Vital Metals Limited (VJF.HM) Seasonal returns chart - Yahoo Finance UK",
+    "Ucore Rare Metals Edges Up as Louisiana Processing Plans Take Clearer Shape - kalkine.ca",
+    "Neo Performance Materials Inc. (NEO.TO) stock price, news, quote and history - Yahoo Finance Singapo"
+  ]
+}
