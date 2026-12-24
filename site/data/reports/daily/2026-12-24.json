@@ -1,0 +1,202 @@
+{
+  "date": "2026-12-24",
+  "generated_at": "2026-12-24T15:18:13.994088Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "lynas-2026-12-24-002",
+      "importance_score": 0.65,
+      "importance_reasons": [
+        "情緒極端"
+      ],
+      "title": "Lynas Rare Earths (ASX:LYC): Record Output and Growth Projects - Kalkine",
+      "companies": [
+        "lynas"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.75
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOcUJlR21KalpqX0JqcWpsVDk0YUhoZGhfcmZxd0gtRzlUcXJuaE9rMS1uaWJDR2V6MjlOQWcxNlE4QVJpWUZONi04akxuRTFHVFBWWFpDVjYtUEpEeEIySVp2eTl0VTQxMzZiSGpOamQyRnEyei1PdmNPWXE3cXV6R0dfMHRfSl9udHp3ZG81SzZLX0tRMlQ5ZA?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "unknown-2026-12-24-008",
+      "importance_score": 0.65,
+      "importance_reasons": [
+        "情緒極端"
+      ],
+      "title": "Glencore CEO keeps door open to a deal with Rio Tinto in 2027",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 1.0
+      },
+      "source_url": "https://www.mining.com/glencore-ceo-keeps-door-open-to-a-deal-with-rio-tinto-in-2027/"
+    },
+    {
+      "rank": 3,
+      "event_id": "lynas-2026-12-24-001",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Lynas Rare Earths Shares Slide Nearly 4% in Morning Trade Following Meteoric Scheme Booklet Dispatch - International Business Times Australia",
+      "companies": [
+        "lynas"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQN1RRTjl0SzExNVQ0d2RuS1JBanVLS002aTFjM0RCRmFPRlc2MmFabllHMTdfMWFfanBQb2lkTDRhWlU3UmlLZ1RLS0lZdGxrME9iQzZxLWRrbWwxN29lVjhRZkNtQ29WT0w2RHljczBDNEZFbnU5ZERZMzctZ3JLd0tpSmt3bEk?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "unknown-2026-12-24-003",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Rare earth stocks retreat as U.S.-China trade truce extension eases supply fears - Investing.com",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPbnV3cDFoMWkwbnZkcDRKZFotNFctajU4UEFpZ2Q0aEg1TWR0R3dtbTkyVnBjRXBQc3FtY1dQeXR2V0xmNEY0Q2NwZk1seEswckZnbE1FOU1nWldqRmptVHhQSVJ5YWEyVloxazg5Z3NsajBpcDgyUk9kYkZFQVBPU2F6eElxLWdzcVcyTEZ0X0VRdF9LdnIxWEQ2Q1k5WU1WWC1TQWMzTDFwVWFYM0hqS1k1V3BudDVvMHlRU0xOa3VBalVxYlBmMGd5SQ?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "unknown-2026-12-24-004",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "China's Northern Rare Earth Plans Up to 1.2 Billion Yuan Stake Increase; Midea's 2.84 Billion Yuan Internal Transfer Among Dense A-Share Pre-Market Filings - BigGo Finance",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.5
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBGUzlKRHpiWk5RM1lZZXVPRGtzR3hMeWFjeEdLNllaU21wX2RNekhoa2RaT1k5VmY5X2JkdTJaR1JxY25PVTBKc29oUEFLRXBOb19lZkktQlFmUmo0ZU5jRWdaTkxLMlBrYno3ZkxjeEVFT1JhSXc?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "industry_general": {
+      "today": 14,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.16,
+      "sentiment_7d_avg": null
+    },
+    "china_export_control": {
+      "today": 2,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 14,
+    "sentiment_distribution": {
+      "positive": 3,
+      "neutral": 11,
+      "negative": 0
+    },
+    "top_companies": [
+      {
+        "id": "lynas",
+        "count": 2
+      },
+      {
+        "id": "rainbow",
+        "count": 1
+      },
+      {
+        "id": "china_rare_earth",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 14
+      },
+      {
+        "id": "china_export_control",
+        "count": 2
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 353,
+    "dup_title": 185,
+    "too_old": 92,
+    "gate1_blocked": 28,
+    "gate2_blocked": 13,
+    "passed": 35,
+    "pass_rate": "20.8%",
+    "gate2_block_rate": "7.7%",
+    "gate2_samples": [
+      "Vital Metals Ltd Market Cap – ASX:VML - TradingView",
+      "Vital Metals Ltd (VJF.MU) Seasonal returns chart - Yahoo Finance - Yahoo Finance Singapore",
+      "What Comes Next for Vital Metals (ASX:VML) After Shares fell 9% on Wednesday? - Kalkine",
+      "Vital Metals Limited (VJF.HM) Seasonal returns chart - Yahoo Finance UK",
+      "Ucore Rare Metals Edges Up as Louisiana Processing Plans Take Clearer Shape - kalkine.ca"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 14 則事件，焦點為萊納斯、Rainbow Rare Earths、中國稀土相關動態：「Lynas Rare Earths (ASX:LYC): Record Output and Growth Pro...」。整體情緒偏正面，市場信心回溫。",
+    "signals": [
+      {
+        "text": "Lynas Rare Earths (ASX:LYC): Record Output and Growth Projects - Kalkine（礦業產業通用）",
+        "level": "green"
+      },
+      {
+        "text": "Glencore CEO keeps door open to a deal with Rio Tinto in 2027（礦業產業通用）",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
