@@ -13,8 +13,8 @@
   },
   "north_rare_earth": {
     "earliest": "2000-01-03",
-    "latest": "2026-12-24",
-    "count": 6662,
+    "latest": "2026-12-25",
+    "count": 6663,
     "history_complete": true
   },
   "iluka": {
@@ -43,8 +43,8 @@
   },
   "vital": {
     "earliest": "2005-10-10",
-    "latest": "2026-12-23",
-    "count": 5366,
+    "latest": "2026-12-24",
+    "count": 5367,
     "history_complete": true
   },
   "pensana": {
@@ -67,8 +67,8 @@
   },
   "shenghe": {
     "earliest": "2003-05-29",
-    "latest": "2026-12-24",
-    "count": 5774,
+    "latest": "2026-12-25",
+    "count": 5775,
     "history_complete": true
   },
   "neo": {
@@ -85,8 +85,8 @@
   },
   "china_rare_earth": {
     "earliest": "2000-01-04",
-    "latest": "2026-12-23",
-    "count": 6724,
+    "latest": "2026-12-24",
+    "count": 6725,
     "history_complete": true
   },
   "etf_remx": {

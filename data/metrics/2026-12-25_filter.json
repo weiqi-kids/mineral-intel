@@ -1,0 +1,16 @@
+{
+  "total_raw": 354,
+  "dup_title": 201,
+  "no_date": 0,
+  "too_old": 98,
+  "gate1_fail": 26,
+  "gate2_fail": 14,
+  "passed": 15,
+  "gate2_samples": [
+    "Vital Metals Ltd Market Cap – ASX:VML - TradingView",
+    "Vital Metals Ltd (VJF.MU) Seasonal returns chart - Yahoo Finance - Yahoo Finance Singapore",
+    "What Comes Next for Vital Metals (ASX:VML) After Shares fell 9% on Wednesday? - Kalkine",
+    "UCORE RARE METALS INC. : JEFFERIES CUTS TARGET PRICE TO C$2.15 FROM C$2.30 - TradingView",
+    "Ucore Receives Initial Machine A Commissioning Feedstock at the Louisiana SMC - OTC Markets"
+  ]
+}
